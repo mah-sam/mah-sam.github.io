@@ -15,7 +15,7 @@ export function getReadingTime(content: string): string {
 
 export const SITE = {
   title: 'Mahmoud Sameh',
-  description: 'Researcher & Engineer. Foundation model adaptation, computer vision, and applied ML.',
+  description: 'I build software and research AI. Founder & AI Engineer at Simak Labs (delvia.health, simak.ai, jiwarstays.com), with research in computer vision and machine learning.',
   url: 'https://mahmoud-sameh.me',
   author: 'Mahmoud Sameh',
   email: 'hi@mahmoud-sameh.me',

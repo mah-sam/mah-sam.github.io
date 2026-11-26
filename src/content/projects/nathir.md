@@ -6,7 +6,7 @@ tags: ["AI & Deep Learning"]
 image: "/images/projects/nathir.jpg"
 link: "/reports/nathir-pitch-deck.pdf"
 linkLabel: "Showcase"
-featured: true
+featured: false
 order: 3
 ---
 

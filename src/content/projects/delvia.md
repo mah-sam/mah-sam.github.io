@@ -8,7 +8,7 @@ imagePosition: "left"
 live: "https://delvia.health"
 link: "https://play.google.com/store/apps/details?id=ai.simak.delvia"
 linkLabel: "Google Play"
-featured: false
+featured: true
 order: 0
 ---
 

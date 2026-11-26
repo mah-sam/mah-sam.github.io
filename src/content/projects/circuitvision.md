@@ -5,7 +5,7 @@ date: 2025-06-01
 tags: ["Image Processing", "Computer Vision", "AI & Deep Learning"]
 image: "/images/projects/circuitvision-desktop.png"
 github: "https://github.com/JKc66/CircuitVision/"
-featured: true
+featured: false
 order: 2
 ---
 

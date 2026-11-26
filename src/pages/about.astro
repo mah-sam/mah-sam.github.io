@@ -3,23 +3,30 @@ import PageLayout from '../layouts/PageLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import { SITE } from '../lib/utils';
 
+// Grouped as in the AI CV (CV/Mahmoud_Sameh_CV_AI.tex)
 const skills = {
+  'Software': [
+    'TypeScript', 'JavaScript', 'Python', 'SQL',
+    'Next.js', 'React Native', 'FastAPI', 'Django',
+  ],
   'AI & Machine Learning': [
-    'Deep Learning', 'Computer Vision', 'Document Intelligence',
-    'NLP / LLM Integration', 'Data Preprocessing',
+    'LLM Agents (LangChain, LangGraph)', 'RAG & Vector Databases',
+    'Foundation Models & VLMs', 'Fine-Tuning', 'Computer Vision',
+    'PyTorch', 'TensorFlow', 'Hugging Face', 'MLOps & Model Deployment',
   ],
-  'Languages & Frameworks': [
-    'Python', 'PyTorch', 'TensorFlow', 'Pandas', 'OpenCV',
-    'C', 'SQL', 'JavaScript',
-  ],
-  'Engineering & Tools': [
-    'Control Theory', 'DSP', 'Embedded Systems', 'Robotics',
-    'MATLAB / Simulink', 'Git', 'Django',
+  'DevOps & Cloud': [
+    'Git', 'CI/CD (GitHub Actions)', 'pytest', 'Jest', 'Docker',
+    'Linux', 'Nginx', 'GCP', 'Firebase',
   ],
 };
+
+// The electrical engineering side, kept in a smaller card
+const engineering = [
+  'Control Theory', 'DSP', 'Embedded Systems', 'Robotics', 'MATLAB / Simulink',
+];
 ---
 
-<PageLayout title="About" description="Learn more about Mahmoud Sameh, AI Solution Engineer.">
+<PageLayout title="About" description="About Mahmoud Sameh, Founder & AI Engineer at Simak Labs. He builds software and researches AI.">
   <!-- Hero -->
   <section class="pt-24 sm:pt-32 pb-10 sm:pb-16 px-4 sm:px-6 dot-grid relative">
     <div class="hero-orb hero-orb-2" aria-hidden="true" style="top: -150px; right: -200px;"></div>
@@ -43,18 +50,21 @@ const skills = {
         <div class="md:col-span-8 scroll-reveal text-center md:text-left">
           <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 sm:mb-4">About Me</h1>
           <p class="text-lg sm:text-xl gradient-text font-mono font-medium mb-4 sm:mb-6">
-            Researcher & Engineer
+            I build software and research AI.
           </p>
           <div class="space-y-3 sm:space-y-4 text-sm sm:text-base text-[var(--color-text-secondary)] leading-relaxed">
             <p>
-              I am an Electrical Engineer and AI researcher with a deep passion for artificial intelligence
-              and its real-world applications. My work sits at the intersection of AI research and practical
-              engineering, spanning foundation model adaptation, computer vision, and applied ML.
+              I design, build and run complete software platforms: web and mobile apps, the backends
+              behind them, and the AI inside them. At Simak Labs I built and run delvia.health,
+              simak.ai and jiwarstays.com, each shipped through automated tests and CI/CD.
             </p>
             <p>
-              With a strong foundation in both electrical engineering and AI/ML, I design and build
-              intelligent systems that solve meaningful problems. I'm a lifelong learner who thrives on
-              expanding my skills across disciplines.
+              Alongside that, I research computer vision and machine learning. Three of my papers were
+              published in 2026, in IEEE Access, MDPI Healthcare and SoftwareX, and a fourth is in revision.
+            </p>
+            <p>
+              My electrical engineering degree, which I finished top of my class, is where I learned to
+              treat hardware, software and AI as one system.
             </p>
             <p>
               I believe in building in public, sharing knowledge, and growing through collaboration.
@@ -106,6 +116,16 @@ const skills = {
             </div>
           </div>
         ))}
+      </div>
+      <div class="glass-card p-4 sm:p-5 mt-4 sm:mt-8 scroll-reveal flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
+        <h3 class="font-mono text-xs text-[var(--color-accent-violet)] uppercase tracking-wider shrink-0">
+          Electrical Engineering
+        </h3>
+        <div class="flex flex-wrap gap-1.5 sm:gap-2">
+          {engineering.map((skill) => (
+            <span class="tech-badge text-[0.65rem] sm:text-xs">{skill}</span>
+          ))}
+        </div>
       </div>
     </div>
   </section>

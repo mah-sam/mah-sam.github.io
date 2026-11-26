@@ -1,5 +1,13 @@
 ---
 import { SITE } from '../lib/utils';
+
+// Two tracks, equal weight: what I build and what I research.
+// Simak Labs is named, not linked: the way to reach me is my own email.
+const products = [
+  { label: 'delvia.health', href: 'https://delvia.health' },
+  { label: 'simak.ai', href: 'https://simak.ai' },
+  { label: 'jiwarstays.com', href: 'https://jiwarstays.com' },
+];
 ---
 
 <section class="relative min-h-screen flex items-center overflow-hidden dot-grid">
@@ -20,16 +28,35 @@ import { SITE } from '../lib/utils';
       </h1>
 
       <!-- Title -->
-      <p class="text-lg sm:text-2xl md:text-3xl font-mono gradient-text font-medium mb-4 sm:mb-6 scroll-reveal">
-        Researcher & Engineer
+      <p class="text-lg sm:text-2xl md:text-3xl font-mono gradient-text font-medium mb-6 sm:mb-8 scroll-reveal">
+        I build software and research AI.
       </p>
 
-      <!-- Tagline -->
-      <p class="text-sm sm:text-lg text-[var(--color-text-secondary)] max-w-xl mb-8 sm:mb-10 scroll-reveal leading-relaxed">
-        Electrical engineer with a deep focus on AI. I research, build, and ship. My work spans
-        computer vision, foundation model adaptation, and applied ML across domains from fintech
-        and healthcare to robotics.
-      </p>
+      <!-- The two tracks -->
+      <dl class="grid grid-cols-1 sm:grid-cols-[8.5rem_1fr] gap-x-6 gap-y-1 sm:gap-y-4 max-w-xl mb-8 sm:mb-10 text-sm sm:text-lg leading-relaxed scroll-reveal">
+        <dt class="font-mono text-xs sm:text-sm uppercase tracking-wider text-[var(--color-accent-blue)] sm:pt-1">Building</dt>
+        <dd class="text-[var(--color-text-secondary)] mb-4 sm:mb-0">
+          Simak Labs:
+          {products.map((product, i) => (
+            <>
+              <a
+                href={product.href}
+                target="_blank"
+                rel="noopener"
+                class="text-[var(--color-text-primary)] underline decoration-[var(--color-border-hover)] underline-offset-4 hover:text-[var(--color-accent-blue)] transition-colors"
+              >{product.label}</a>{i < products.length - 2 ? ', ' : i === products.length - 2 ? ' and ' : ''}
+            </>
+          ))}
+        </dd>
+        <dt class="font-mono text-xs sm:text-sm uppercase tracking-wider text-[var(--color-accent-violet)] sm:pt-1">Researching</dt>
+        <dd class="text-[var(--color-text-secondary)]">
+          Computer vision and machine learning,
+          <a
+            href="/publications"
+            class="text-[var(--color-text-primary)] underline decoration-[var(--color-border-hover)] underline-offset-4 hover:text-[var(--color-accent-blue)] transition-colors"
+          >three published papers</a>
+        </dd>
+      </dl>
 
       <!-- CTAs -->
       <div class="flex flex-wrap gap-3 scroll-reveal">
@@ -45,10 +72,17 @@ import { SITE } from '../lib/utils';
         */}
         <a
           href={`mailto:${SITE.email}`}
-          class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg border border-[var(--color-border)] text-[var(--color-text-primary)] font-medium text-sm hover:border-[var(--color-border-hover)] hover:bg-[var(--color-bg-card)] transition-all"
+          class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg bg-[var(--color-accent-blue)] text-white font-medium text-sm hover:opacity-90 transition-opacity"
         >
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           Get in Touch
+        </a>
+        <a
+          href="/projects"
+          class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg border border-[var(--color-border)] text-[var(--color-text-primary)] font-medium text-sm hover:border-[var(--color-border-hover)] hover:bg-[var(--color-bg-card)] transition-all"
+        >
+          See My Work
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
       </div>
     </div>

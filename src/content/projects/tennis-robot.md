@@ -6,7 +6,7 @@ tags: ["Image Processing", "Computer Vision", "Control & Electrical Engineering"
 video: "/videos/tennis-robot.mp4"
 link: "/reports/tennis-robot-report.pdf"
 linkLabel: "Technical Report"
-featured: true
+featured: false
 order: 1
 ---
 
