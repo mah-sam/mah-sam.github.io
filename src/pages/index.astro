@@ -20,11 +20,10 @@ const structuredData = {
       url: SITE.url,
       email: `mailto:${SITE.email}`,
       image: `${SITE.url}/images/MS.jpg`,
-      jobTitle: 'Founder & AI Engineer',
+      jobTitle: 'Full-Stack & AI Engineer',
       worksFor: {
         '@type': 'Organization',
         name: 'Simak Labs',
-        url: 'https://labs.simak.ai',
       },
       alumniOf: {
         '@type': 'CollegeOrUniversity',
@@ -77,30 +76,44 @@ try {
 const careerTimeline: TimelineEntry[] = [
   {
     date: 'Jun 2026 – Present',
-    title: 'Founder & AI Engineer',
+    title: 'Full-Stack & AI Engineer',
     company: 'Simak Labs',
-    description: 'Built and runs three products in production: delvia.health, an AI health agent; simak.ai, an agentic document extraction platform; and jiwarstays.com, hotel comparison and booking for Makkah and Madinah. Each ships through CI/CD with automated tests.',
+    description: 'Built and maintain three production platforms: delvia.health, a cross-platform AI health agent; simak.ai, an Arabic-first agentic document-extraction API; and jiwarstays.com, a hotel comparison and booking platform for Makkah and Madinah. Each ships through GitHub Actions CI/CD with automated tests.',
     accent: 'blue',
   },
   {
     date: 'Mar 2026 – Present',
-    title: 'Researcher',
+    title: 'AI Researcher',
     company: 'Independent',
-    description: 'Conducting independent AI research across applied ML, computer vision, control, and embedded systems.',
+    description: 'Conducting applied AI research across foundation model adaptation, computer vision, and hyperspectral imaging, with three peer-reviewed 2026 publications and one manuscript in revision.',
     accent: 'violet',
+  },
+  {
+    date: 'Feb – Dec 2026',
+    title: 'Full-Stack Engineer (Part-time)',
+    company: 'Birkar Tech',
+    description: 'Engineered shannah.app, an Arabic-first home-cook marketplace spanning a Laravel 12 REST API, Vue 3 admin dashboard, three React Native apps (customer, vendor, driver), Laravel Reverb WebSockets, Mada payments, and ZATCA-aligned VAT handling.',
+    accent: 'blue',
   },
   {
     date: 'Oct 2025 – Feb 2026',
     title: 'AI Engineer Intern',
     company: 'Aajil Fintech',
-    description: 'Built AI infrastructure to automate credit risk assessment. Developed a feature-engineering pipeline generating financial analyses from raw application data. Trained and deployed classification/extraction models with end-to-end MLOps.',
+    description: 'Built Python AI infrastructure to automate credit risk assessment and generate structured financial analyses from raw application data. Trained and deployed classification and extraction models with end-to-end MLOps.',
+    accent: 'violet',
+  },
+  {
+    date: 'Sep 2025',
+    title: 'AI Co-Innovation Program',
+    company: 'Aramco & RDIA',
+    description: 'Applied deep learning and hyperspectral spectral-signature identification to remote methane and gas emission detection.',
     accent: 'blue',
   },
   {
     date: 'Jun – Aug 2025',
     title: 'Research Intern',
     company: 'King Fahd University of Petroleum and Minerals',
-    description: 'Designed a complete experimental protocol for a novel hyperspectral imaging dataset of date fruits. Developed the full software stack for push-broom HSI hardware and created an open-source GUI (PyQt6) now under journal review at SoftwareX.',
+    description: 'Designed the experimental protocol for a novel hyperspectral imaging dataset of date fruits. Developed the Python acquisition stack and open-source PyQt6 GUI for push-broom HSI hardware, published in SoftwareX (2026).',
     accent: 'violet',
   },
   {

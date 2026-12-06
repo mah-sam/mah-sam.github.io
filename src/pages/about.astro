@@ -3,20 +3,21 @@ import PageLayout from '../layouts/PageLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import { SITE } from '../lib/utils';
 
-// Grouped as in the AI CV (CV/Mahmoud_Sameh_CV_AI.tex)
+// Grouped to align with Mahmoud_Sameh_CV_AIS.tex and Mahmoud_Sameh_CV_AI.tex
 const skills = {
   'Software': [
-    'TypeScript', 'JavaScript', 'Python', 'SQL',
-    'Next.js', 'React Native', 'FastAPI', 'Django',
+    'TypeScript', 'Python', 'PHP', 'SQL',
+    'React', 'Next.js', 'React Native (Expo)', 'Vue 3',
+    'FastAPI', 'Django', 'Laravel', 'Node.js', 'Tailwind CSS',
   ],
   'AI & Machine Learning': [
-    'LLM Agents (LangChain, LangGraph)', 'RAG & Vector Databases',
-    'Foundation Models & VLMs', 'Fine-Tuning', 'Computer Vision',
-    'PyTorch', 'TensorFlow', 'Hugging Face', 'MLOps & Model Deployment',
+    'LLM Agents (LangChain, LangGraph)', 'Structured Outputs', 'RAG & Vector Search',
+    'Foundation Models & VLMs', 'Fine-Tuning / LoRA', 'Computer Vision (YOLOv11, SAM 2, OpenCV)',
+    'PyTorch', 'TensorFlow', 'Hugging Face', 'MLOps',
   ],
-  'DevOps & Cloud': [
-    'Git', 'CI/CD (GitHub Actions)', 'pytest', 'Jest', 'Docker',
-    'Linux', 'Nginx', 'GCP', 'Firebase',
+  'DevOps, Data & Cloud': [
+    'PostgreSQL', 'Redis', 'Docker', 'GitHub Actions CI/CD',
+    'pytest / Jest / PHPUnit', 'Linux', 'Nginx', 'GCP', 'Firebase',
   ],
 };
 
@@ -26,7 +27,7 @@ const engineering = [
 ];
 ---
 
-<PageLayout title="About" description="About Mahmoud Sameh, Founder & AI Engineer at Simak Labs. He builds software and researches AI.">
+<PageLayout title="About" description="About Mahmoud Sameh, Full-Stack & AI Engineer building production web, mobile, and LLM platforms alongside computer vision and ML research.">
   <!-- Hero -->
   <section class="pt-24 sm:pt-32 pb-10 sm:pb-16 px-4 sm:px-6 dot-grid relative">
     <div class="hero-orb hero-orb-2" aria-hidden="true" style="top: -150px; right: -200px;"></div>
@@ -54,9 +55,9 @@ const engineering = [
           </p>
           <div class="space-y-3 sm:space-y-4 text-sm sm:text-base text-[var(--color-text-secondary)] leading-relaxed">
             <p>
-              I design, build and run complete software platforms: web and mobile apps, the backends
-              behind them, and the AI inside them. At Simak Labs I built and run delvia.health,
-              simak.ai and jiwarstays.com, each shipped through automated tests and CI/CD.
+              I design, build, and maintain complete software platforms: web and mobile apps, the backends
+              behind them, and the AI inside them. At Simak Labs I built delvia.health,
+              simak.ai, and jiwarstays.com, each shipped through automated tests and CI/CD.
             </p>
             <p>
               Alongside that, I research computer vision and machine learning. Three of my papers were
@@ -172,10 +173,10 @@ const engineering = [
           <div class="flex items-start gap-3 sm:gap-4">
             <div class="w-2 h-2 rounded-full bg-[var(--color-accent-blue)] mt-2 shrink-0"></div>
             <div>
-              <h3 class="font-semibold text-base sm:text-lg">Harvard CS50 - 3 Courses</h3>
-              <p class="text-xs sm:text-sm text-[var(--color-text-muted)] font-mono mb-1.5 sm:mb-2">Harvard University</p>
+              <h3 class="font-semibold text-base sm:text-lg">SDAIA Enjaz Hackathon &amp; Recognition</h3>
+              <p class="text-xs sm:text-sm text-[var(--color-text-muted)] font-mono mb-1.5 sm:mb-2">Saudi Data &amp; AI Authority (SDAIA) · Aramco &amp; RDIA</p>
               <p class="text-xs sm:text-sm text-[var(--color-text-secondary)]">
-                Completed CS50's Introduction to Computer Science, AI with Python, and Understanding Technology.
+                Co-winner of SDAIA's Enjaz Hackathon (150K SAR prize), awarded 2nd Best Graduation Project in AI university-wide, and completed the Aramco &amp; RDIA AI Co-Innovation Program.
               </p>
             </div>
           </div>
