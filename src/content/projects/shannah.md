@@ -3,7 +3,7 @@ title: "Shannah: Arabic-First On-Demand Marketplace"
 description: "HungerStation-style on-demand marketplace for licensed Saudi home producers (أسر منتجة) and small commercial kitchens. A full platform: Laravel 12 backend with a Vue admin panel, three React Native apps (customer, vendor, driver), and realtime order tracking over WebSockets."
 date: 2026-06-01
 tags: ["Full Stack", "Software"]
-live: "https://shnah.com"
+live: "https://shannah.app"
 video: "/videos/shannah-desktop.mp4"
 featured: false
 order: 4
