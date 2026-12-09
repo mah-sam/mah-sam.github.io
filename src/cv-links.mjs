@@ -14,6 +14,9 @@ export const cvs = [
   // AI and full stack
   { slug: 'ais', source: 'Mahmoud_Sameh_CV_AIS.pdf', file: 'Mahmoud_Sameh_CV.pdf', lang: 'en' },
   { slug: 'aisar', source: 'Mahmoud_Sameh_CV_AIS_AR.pdf', file: 'Mahmoud_Sameh_CV_AR.pdf', lang: 'ar' },
+  // AI and full stack, extended (two pages, with courses and recognition),
+  // built from Mahmoud_Sameh_CV_AISE.tex
+  { slug: 'aise', source: 'Mahmoud_Sameh_CV_AISE.pdf', file: 'Mahmoud_Sameh_CV.pdf', lang: 'en' },
   // Electrical engineering
   { slug: 'ee', source: 'Mahmoud_Sameh_CV_EE.pdf', file: 'Mahmoud_Sameh_CV.pdf', lang: 'en' },
   { slug: 'eear', source: 'Mahmoud_Sameh_CV_EE_AR.pdf', file: 'Mahmoud_Sameh_CV_AR.pdf', lang: 'ar' },
