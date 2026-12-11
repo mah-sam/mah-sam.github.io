@@ -2,7 +2,8 @@
 // A CV link (/fai, /ais, /ee...) opens its PDF straight away. The script runs in
 // <head>, before anything is drawn, so the page itself is never seen; the meta
 // refresh covers browsers without JS. The links and their PDFs are listed in
-// src/cv-links.mjs.
+// src/cv-links.mjs. No canonical tag: it would point search engines at the PDF,
+// which robots.txt keeps them from crawling (see scripts/copy-cvs.mjs).
 import { cvs } from '../cv-links.mjs';
 
 interface Props {
@@ -22,7 +23,6 @@ const title = cv.lang === 'ar' ? 'محمود سامح | السيرة الذات�
     <meta charset="utf-8" />
     <meta http-equiv="refresh" content={`0;url=${pdf}`} />
     <meta name="robots" content="noindex" />
-    <link rel="canonical" href={new URL(pdf, Astro.site)} />
     <title>{title}</title>
   </head>
   <body></body>

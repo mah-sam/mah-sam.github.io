@@ -1,3 +1,5 @@
+# The build adds a Disallow line after "Allow: /" for /cv/ and for each CV link
+# in src/cv-links.mjs (scripts/copy-cvs.mjs), so the CV PDFs are not crawled.
 User-agent: *
 Allow: /
 
