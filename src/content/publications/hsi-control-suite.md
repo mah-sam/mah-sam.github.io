@@ -1,6 +1,6 @@
 ---
 title: "HSI Control Suite: An Integrated GUI for Operating and Acquiring Data from DIY Push-Broom Hyperspectral Imaging Systems"
-authors: ["M. Sameh", "A. Albeladi", "A. Fawzy"]
+authors: ["M. Sameh", "A. Hussein", "A. AlBeladi"]
 venue: "SoftwareX"
 date: 2026-01-01
 doi: "10.1016/j.softx.2026.102680"

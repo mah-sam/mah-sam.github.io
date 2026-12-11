@@ -1,5 +1,5 @@
 ---
-title: "Real-Time Human Fall Detection from Video Using YOLOv11 with Pose Estimation: A Paradigm Shift Towards Efficient Transformer-Based Architectures"
+title: "Real-Time Human Fall Detection From Video Using YOLOv11 With Pose Estimation: A Paradigm Shift Toward Efficient Transformer-Based Architectures"
 authors: ["A. BenAbdennour", "M. Sameh", "B. A. Khawaja", "A. K. Vallappil", "A. M. Alenezi", "Q. H. Abbasi", "S. Qazi"]
 venue: "IEEE Access"
 date: 2026-03-18
