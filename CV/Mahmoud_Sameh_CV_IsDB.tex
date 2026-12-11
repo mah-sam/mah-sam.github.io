@@ -1,0 +1,206 @@
+%-------------------------
+% Mahmoud Sameh - CV (Tailored: IsDB Science, Technology and Innovation Internship)
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+
+%--- Packages ---
+\usepackage[margin=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+%--- Orphan/widow control ---
+\clubpenalty=10000
+\widowpenalty=10000
+\interlinepenalty=10000
+
+%--- Colors ---
+\definecolor{linkblue}{RGB}{0, 80, 180}
+\definecolor{subtlegray}{RGB}{100, 100, 100}
+
+%--- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    pdfborder={0 0 0},
+    pdftitle={Mahmoud Sameh -- CV},
+    pdfauthor={Mahmoud Sameh}
+}
+
+%--- Section Formatting ---
+\titleformat{\section}
+  {\large\bfseries\scshape}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+%--- Custom Commands ---
+\newcommand{\cvsep}{\enspace\textbar\enspace}
+
+%--- List Settings ---
+\setlist[itemize]{leftmargin=1.5em, itemsep=1pt, parsep=0pt, topsep=2pt}
+
+%--- Page Numbers ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\textcolor{subtlegray}{Mahmoud Sameh\cvsep Page \thepage\ of \pageref{LastPage}}}
+
+%--- Document Start ---
+\begin{document}
+
+%====================
+% HEADER
+%====================
+\begin{center}
+    {\LARGE \textbf{Mahmoud Sameh}} \\[4pt]
+    \href{mailto:hi@mahmoud-sameh.me}{hi@mahmoud-sameh.me}
+    \cvsep +966\,545\,370\,163
+    \cvsep Saudi Arabia
+    \cvsep \href{https://mahmoud-sameh.me}{mahmoud-sameh.me} \\[2pt]
+    \href{https://github.com/mah-sam}{github.com/mah-sam}
+    \cvsep \href{https://linkedin.com/in/mah-sam}{linkedin.com/in/mah-sam}
+\end{center}
+
+%====================
+% SUMMARY
+%====================
+\vspace{-4pt}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt]
+    \item Recent graduate (June 2025), Egyptian national based in Saudi Arabia; Electrical Engineering, \textbf{top of class} with a \textbf{4.95/5 GPA} from Islamic University of Madinah.
+    \item Analytical and research background spanning various areas of technology; \textbf{three published papers} and \textbf{one under review}.
+    \item Selected among the \textbf{top~100 nationally} for the KAUST AI Summer Training Program.
+    \item Co-winner of \textbf{SDAIA's Enjaz Hackathon} (150K~SAR prize), competing on data-driven productivity solutions.
+    \item Native Arabic speaker; \textbf{IELTS Band~8.0} in English.
+\end{itemize}
+
+%====================
+% EDUCATION
+%====================
+\section{Education}
+
+\textbf{Bachelor of Science (B.S.) in Electrical Engineering} \hfill August 2020 -- June 2025 \\
+\textit{Islamic University of Madinah, Madinah, Saudi Arabia}
+\begin{itemize}
+    \item GPA 4.95/5 (\href{https://github.com/mah-sam/my_cv/blob/main/Mahmoud_Sameh_Transcript.pdf?raw=true}{Academic Record}) (\href{https://github.com/mah-sam/my_cv/blob/main/Mahmoud_Sameh_Certificates.pdf?raw=true}{External Courses})
+    \item Accredited Engineer, Saudi Council of Engineers (SCE) -- Membership No.\ 1213941
+\end{itemize}
+
+%====================
+% LANGUAGE PROFICIENCY
+%====================
+\section{Language Proficiency}
+
+\textbf{Arabic:} Native \\
+\textbf{English -- IELTS Academic:} Overall Band \textbf{8.0} (L: 8.5, R: 8.5, W: 7.0, S: 7.0) (\href{https://drive.google.com/file/d/1XNIae4_Nk_kf3iOh6QK0ZJT7tzAMEPo4}{Certificate}) \\
+\textbf{English -- Duolingo (DET):} Score \textbf{150}/160 (\href{https://certs.duolingo.com/hiwpvm048gwsijqu}{Certificate})
+
+%====================
+% WORK EXPERIENCE
+%====================
+\section{Work Experience}
+
+\needspace{6\baselineskip}
+\textbf{AI Engineer (Full-time Internship)} \hfill October 2025 -- February 2026 \\
+\textit{Aajil Fintech}
+\begin{itemize}
+    \item Assessed AI solution viability and deployment practicality for credit risk applications, defining evaluation criteria and benchmarking performance against business requirements.
+    \item Developed structured analytical pipelines to extract and synthesize financial insights from raw application data, producing reports that informed credit decisions.
+    \item Evaluated model performance across deployment stages, documenting technical feasibility, operational constraints, and cost considerations.
+    \item Synthesized domain expert feedback into structured technical requirements, bridging business stakeholders and the AI development team.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{AI Co-Innovation Program} \hfill September 2025 \\
+\textit{Aramco \& RDIA}
+\begin{itemize}
+    \item Assessed novel remote sensing approaches for environmental monitoring in the energy sector, analyzing technical performance, scalability, and operational constraints.
+    \item Conducted comparative benchmarking of detection technologies across technical performance, cost structure, and deployment requirements, contributing to feasibility assessment documentation.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{Research Intern (Full-time Internship)} \hfill June 2025 -- August 2025 \\
+\textit{King Fahd University of Petroleum and Minerals}
+\begin{itemize}
+    \item Designed structured data collection protocols and managed a systematic experimental database, ensuring analytical rigor and reproducibility across a multi-stage research process.
+    \item Developed data acquisition software integrating hardware control and automated data management for a hyperspectral imaging system.
+    \item Authored a first-author publication documenting tool design rationale, performance benchmarking, and analytical validation (\textit{SoftwareX}, doi: \href{https://doi.org/10.1016/j.softx.2026.102680}{10.1016/j.softx.2026.102680}).
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{Engineering College Student Contributor (Part-time)} \hfill April 2023 -- June 2025 \\
+\textit{Islamic University of Madinah}
+\begin{itemize}
+    \item Produced structured written communications for the Engineering College, developing clear written communication skills across technical and general audiences.
+    \item Synthesized student feedback into structured recommendations for faculty on program initiatives, gaining experience in stakeholder communication and structured reporting.
+\end{itemize}
+
+%====================
+% PUBLICATIONS
+%====================
+\section{Publications}
+
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt, parsep=0pt, topsep=2pt, label={[\arabic*]}]
+
+    \item A.\ M.\ Alenezi, \underline{\textbf{M.\ Sameh}}, M.\ Aljohani, and H.\ S.\ Alharbi, ``Predicting emergency department patient arrivals at hospitals using machine learning techniques,'' \textit{MDPI Healthcare}, 2026, doi: \href{https://doi.org/10.3390/healthcare14091191}{10.3390/healthcare14091191}.
+
+    \item A.\ BenAbdennour, \underline{\textbf{M.\ Sameh}}, B.\ A.\ Khawaja, A.\ K.\ Vallappil, A.\ M.\ Alenezi, Q.\ H.\ Abbasi, and S.\ Qazi, ``Real-time human fall detection from video using YOLOv11 with pose estimation: A paradigm shift towards efficient transformer-based architectures,'' \textit{IEEE Access}, 2026, doi: \href{https://doi.org/10.1109/ACCESS.2026.3674843}{10.1109/ACCESS.2026.3674843}.
+
+    \item \underline{\textbf{M.\ Sameh}}, A.\ BenAbdennour, and J.\ K.\ Ali, ``Efficiently adapting SAM 2 for automated schematic capture from hand-drawn circuit diagrams,'' \textit{IEEE Trans.\ on CAD of Integrated Circuits and Systems}, no.\ TCAD-2025-0847, revision under preparation. [\href{https://docs.google.com/document/d/1F6Xp7tv1xqBt4ojfr0OUyZ-czaBAweY8-Oc1IMQmPW4/edit?usp=sharing}{Abstract}]
+
+    \item \underline{\textbf{M.\ Sameh}}, A.\ Albeladi, and A.\ Fawzy, ``HSI Control Suite: An integrated GUI for operating and acquiring data from DIY push-broom hyperspectral imaging systems,'' \textit{SoftwareX}, 2026, doi: \href{https://doi.org/10.1016/j.softx.2026.102680}{10.1016/j.softx.2026.102680}.
+
+\end{enumerate}
+
+%====================
+% SKILLS
+%====================
+\section{Skills}
+
+\textbf{Analysis \& Reporting:} Technology Assessment, Market Research, Structured Documentation, Feasibility Analysis, Excel, Data Visualization Tools \\
+\textbf{Research Methods:} Survey Design, Systematic Literature Review, Comparative Benchmarking, Database Development \\
+\textbf{Technical:} Machine Learning, Computer Vision, Data Preprocessing, Python (Pandas, PyTorch), SQL \\
+\textbf{Engineering:} Electrical Engineering, Signal Processing, Embedded Systems \\
+\textbf{Project Portfolio:} \href{https://mahmoud-sameh.me/projects}{Selected Projects}
+
+%====================
+% COURSES
+%====================
+\section{Courses}
+
+\begin{itemize}
+    \item \href{https://drive.google.com/file/d/1ac0k426s2n_2xGi4S_94i1GXu-SInNdP}{KFUPM: Research Skills} (10-Hour Course) \hfill {\small\textcolor{subtlegray}{June 2025}}
+    \item KAUST Academy: \href{https://drive.google.com/file/d/1PmtHOIsClAmkJRSYVuh4JTqRT2wR0jRy}{Intro to AI} \& \href{https://drive.google.com/file/d/1rHS5PM1B7ybo28bhWVvomUxvcA3THdSQ}{Advanced AI} (Passed All 3 Stages) \hfill {\small\textcolor{subtlegray}{February 2025}}
+    \item \href{https://drive.google.com/file/d/1G_3iRQgpgv_3g9dKEcYYTLn4n6ER897o}{Essentials of Survey Methodology in Scientific Research} \hfill {\small\textcolor{subtlegray}{April 2024}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/ZNPZ3QTJP4DR}{Mathematics for ML \& Data Science Specialization} (2 Courses) \hfill {\small\textcolor{subtlegray}{October 2023}}
+    \item \href{https://drive.google.com/file/d/1Qld1C9ls_WXaPRMBtj52VcwJe99sWPue}{Entrepreneurship Program} (36-Hour Intensive) \hfill {\small\textcolor{subtlegray}{April 2021}}
+\end{itemize}
+\noindent Full list with certificates: \href{https://github.com/mah-sam/my_cv/blob/main/Mahmoud_Sameh_Certificates.pdf?raw=true}{Direct Link}
+
+%====================
+% PARTICIPATION & ACKNOWLEDGMENT
+%====================
+\section{Participation \& Acknowledgment}
+
+\begin{itemize}
+    \item Aramco \& RDIA: AI Co-Innovation (\href{https://drive.google.com/file/d/1nK80cLlYmrL7zdheAk0iBbEg5E7hZLQ1}{Certificate}) \hfill {\small\textcolor{subtlegray}{September 2025}}
+    \item Acknowledgment of Academic Excellence (\href{https://drive.google.com/file/d/1uWwoPLUG6_SnSjraesoGZN}{Certificate}) \hfill {\small\textcolor{subtlegray}{May 2025}}
+    \item Enjaz Hackathon -- Co-Winner (\href{https://drive.google.com/file/d/1Sf54DT8y95k4F92S2wiBXaH75mxIL_mk}{Certificate 1}) (\href{https://drive.google.com/file/d/1aL0fQ2zMIULmd_scjSJOl4Cgo_PJy3ho}{Certificate 2}) \hfill {\small\textcolor{subtlegray}{January 2025}}
+    \item 13th International Cultural Festival (\href{https://drive.google.com/file/d/11go0R0-DrOSXo_JHKjosuXk-_1gTVG38}{Certificate}) \hfill {\small\textcolor{subtlegray}{April 2025}}
+    \item Letter of Appreciation, Control Lab Redesign (\href{https://drive.google.com/file/d/1U9wT50v8ILNLe8uOIA3PEqst3398xWAI}{Letter}) \hfill {\small\textcolor{subtlegray}{April 2025}}
+\end{itemize}
+
+\end{document}

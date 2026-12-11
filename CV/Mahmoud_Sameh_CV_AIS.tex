@@ -1,0 +1,159 @@
+%-------------------------
+% Mahmoud Sameh - Professional CV (AIS)
+% Full-Stack & AI Engineer
+%-------------------------
+\documentclass[a4paper,10pt]{article}
+
+%--- Packages ---
+\usepackage[top=0.33in,bottom=0.33in,left=0.55in,right=0.55in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}           % Palatino font
+\usepackage{microtype}          % Better justification, prevents bad hyphenation
+\usepackage{parskip}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+%--- Orphan/widow control & ATS no-hyphenation ---
+\clubpenalty=10000
+\widowpenalty=10000
+\interlinepenalty=10000
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+%--- Colors ---
+\definecolor{linkblue}{RGB}{0, 80, 180}
+\definecolor{subtlegray}{RGB}{100, 100, 100}
+
+%--- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    pdfborder={0 0 0},
+    pdftitle={Mahmoud Sameh -- Full-Stack and AI Engineer CV},
+    pdfauthor={Mahmoud Sameh}
+}
+
+%--- Section Formatting (ATS-safe: \MakeUppercase avoids \scshape glyph spacing) ---
+\titleformat{\section}
+  {\normalsize\bfseries}
+  {}
+  {0em}
+  {\MakeUppercase}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{3.2pt}{2pt}
+
+%--- Custom Commands ---
+\newcommand{\cvsep}{\enspace\textbar\enspace}
+
+%--- List Settings ---
+\setlist[itemize]{leftmargin=1.3em, itemsep=0pt, parsep=0pt, topsep=0.5pt}
+
+%--- Page Numbers ---
+\pagestyle{empty}
+
+%--- Document Start ---
+\begin{document}
+
+%====================
+% HEADER
+%====================
+\begin{center}
+    {\LARGE \textbf{Mahmoud Sameh}} \\[1.5pt]
+    {\small Full-Stack \& AI Engineer} \\[2pt]
+    \href{mailto:hi@mahmoud-sameh.me}{hi@mahmoud-sameh.me}
+    \cvsep +966\,545\,370\,163
+    \cvsep Madinah, Saudi Arabia \\[1pt]
+    \href{https://mahmoud-sameh.me}{mahmoud-sameh.me}
+    \cvsep \href{https://github.com/mah-sam}{github.com/mah-sam}
+    \cvsep \href{https://linkedin.com/in/mah-sam}{linkedin.com/in/mah-sam}
+\end{center}
+
+%====================
+% SUMMARY
+%====================
+\section{Summary}
+\begin{itemize}[leftmargin=1.3em, itemsep=0pt, parsep=0pt, topsep=0.5pt]
+    \item \textbf{Full-Stack \& AI Engineer} shipping multi-platform web, mobile, and LLM-powered products end to end across \textbf{TypeScript, Next.js, React Native, Python, FastAPI, Django, and Laravel} with automated \textbf{GitHub Actions CI/CD} and \textbf{Docker}.
+    \item \textbf{B.S. Electrical Engineering}, top of class (GPA \textbf{4.95/5}, 2025); \textbf{IELTS Academic 8.0}; co-winner of \textbf{SDAIA's Enjaz Hackathon} (150K~SAR).
+    \item \textbf{Transferable iqama}; accredited engineer, \textbf{Saudi Council of Engineers (No.~1213941)}.
+\end{itemize}
+
+%====================
+% WORK EXPERIENCE
+%====================
+\section{Work Experience}
+
+\needspace{5\baselineskip}
+\textbf{Full-Stack \& AI Engineer} \hfill June 2026 -- Present \\
+\textit{Simak Labs} \hfill Madinah, Saudi Arabia
+\begin{itemize}
+    \item \textbf{Jiwar (\href{https://jiwarstays.com}{jiwarstays.com}):} Built a 6-language hotel comparison and booking platform using \textbf{Next.js, React, Tailwind CSS, and Medusa}, with a hotelier pricing portal and automated rate checks across 70 hotels ($\sim$12,800 checks/day).
+    \item \textbf{Delvia Health (\href{https://delvia.health}{delvia.health}):} Engineered a cross-platform AI health agent (\textbf{Expo React Native, TypeScript, Laravel}) on Google Play, TestFlight, and web in 7 RTL/LTR languages with encrypted records, paid plans, and \textbf{GitHub Actions} CI/CD with OTA updates.
+    \item \textbf{Simak (\href{https://simak.ai}{simak.ai}):} Architected an Arabic-first agentic document-extraction API (\textbf{FastAPI, Next.js, Docker, GCP}) using structured-output LLMs, two-pass verification, human-in-the-loop grounding, and \textbf{300+ automated tests}.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Full-Stack Engineer (Part-time)} \hfill February 2026 -- December 2026 \\
+\textit{Birkar Tech} \hfill Madinah, Saudi Arabia
+\begin{itemize}
+    \item Engineered \textbf{Shannah (\href{https://shannah.app}{shannah.app})}, an Arabic-first home-cook marketplace spanning \textbf{three React Native apps} (customer, vendor, driver), a \textbf{Vue~3} admin dashboard, and a \textbf{Laravel~12} REST API with \textbf{Laravel Reverb WebSockets} for live order tracking.
+    \item Implemented \textbf{Mada} payments, \textbf{ZATCA}-aligned inclusive VAT and server-authoritative order totals, OTP login, push notifications, and zero-downtime tested release pipelines.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{AI Engineer (Full-time Internship)} \hfill October 2025 -- February 2026 \\
+\textit{Aajil Fintech} \hfill Riyadh, Saudi Arabia (Hybrid)
+\begin{itemize}
+    \item Built \textbf{Python} AI pipelines to automate credit risk assessment and generate structured financial analyses from raw data.
+    \item Trained and deployed classification and extraction models with end-to-end MLOps, turning credit SME feedback into model updates.
+\end{itemize}
+
+\needspace{3\baselineskip}
+\textbf{Research Intern (Full-time Internship)} \hfill June 2025 -- August 2025 \\
+\textit{King Fahd University of Petroleum and Minerals} \hfill Dhahran, Saudi Arabia (On-site)
+\begin{itemize}
+    \item Built the \textbf{Python} hardware control stack and open-source \textbf{PyQt6} GUI for push-broom hyperspectral imaging (camera control, stepper synchronization, calibration, cube assembly), published in \textit{SoftwareX}, and designed the data protocol for a date-fruit HSI dataset.
+\end{itemize}
+
+%====================
+% SKILLS
+%====================
+\section{Skills}
+\vspace{2pt}
+\begingroup
+\setlength{\parskip}{1.5pt}
+\textbf{Full-Stack:} TypeScript, Python, PHP, SQL; React, Next.js, React Native (Expo), Vue~3, FastAPI, Django, Laravel, Node.js, Tailwind CSS
+
+\textbf{AI \& ML:} LLM Agents \& Tool Calling, Structured Outputs, RAG, Computer Vision (YOLOv11, SAM~2, OpenCV), PyTorch, MLOps
+
+\textbf{Infrastructure \& CI/CD:} Docker, Linux, Nginx, PostgreSQL, Redis, GitHub Actions, Automated Testing (pytest, Jest, PHPUnit), GCP, Firebase
+
+\textbf{Integrations:} Mada, Apple Pay \& STC Pay (EdfaPay), ZATCA E-Invoicing, WebSockets, OTP Auth, WhatsApp, Maps, Arabic RTL, App Store / Google Play Releases
+\endgroup
+
+%====================
+% EDUCATION
+%====================
+\section{Education}
+\textbf{Bachelor of Science (B.S.) in Electrical Engineering} \hfill August 2020 -- June 2025 \\
+\textit{Islamic University of Madinah, Madinah, Saudi Arabia}. GPA \textbf{4.95/5}, top of class, First Class Honors (\href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Transcript.pdf}{Transcript}). Languages: Arabic (native), English (\href{https://drive.google.com/file/d/1XNIae4_Nk_kf3iOh6QK0ZJT7tzAMEPo4}{IELTS Academic 8.0}).
+
+%====================
+% PUBLICATIONS & HONORS
+%====================
+\section{Publications \& Honors}
+\begin{itemize}
+    \item \textbf{Peer-Reviewed Publications (2026):} First-author in \textit{SoftwareX} (\href{https://doi.org/10.1016/j.softx.2026.102680}{10.1016/j.softx.2026.102680}); co-author in \textit{IEEE Access} (\href{https://doi.org/10.1109/ACCESS.2026.3674843}{10.1109/ACCESS.2026.3674843}) and \textit{MDPI Healthcare} (\href{https://doi.org/10.3390/healthcare14091191}{10.3390/healthcare14091191}); manuscript in revision at \textit{IEEE TCAD}.
+    \item \textbf{Honors \& Programs:} Co-winner, \textbf{SDAIA Enjaz Hackathon} (150K~SAR, 2025); \textbf{2nd Best Graduation Project in AI}, university-wide (2025); \textbf{KAUST Academy} Advanced AI (top 100 nationally, 2024); \textbf{Aramco \& RDIA} AI Co-Innovation (2025).
+\end{itemize}
+
+\end{document}

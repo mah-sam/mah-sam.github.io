@@ -1,0 +1,233 @@
+%-------------------------
+% Mahmoud Sameh - Professional CV (AIS, Arabic / RTL)
+% Arabic version of Mahmoud_Sameh_CV_AIS.tex, written for Saudi and Gulf
+% readers rather than translated line by line. 15 November 2026.
+% Preamble from Mahmoud_Sameh_CV_AR.tex. Publications stay in English.
+% 16 November 2026: Jiwar and Delvia lead the Simak Labs entry, one bullet
+% each; the other products share a third.
+% 17 November 2026: framed for full-time roles in Saudi Arabia: no Founder in
+% the header or job title, transferable iqama and SCE number on page 1, and
+% the Saudi payment and e-invoicing integrations named in Skills.
+% Compile with: xelatex (NOT pdflatex)
+%   latexmk -xelatex Mahmoud_Sameh_CV_AIS_AR.tex
+%-------------------------
+% No optional diacritics (shadda, short vowels, tanween): ATS parsers split words at them.
+\documentclass[a4paper,11pt]{article}
+
+%--- Packages ---
+\usepackage[top=0.6in,bottom=0.6in,left=0.75in,right=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\usepackage{hyperref}          % MUST load before polyglossia/bidi
+\usepackage{polyglossia}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+%--- Languages & Fonts ---
+\setmainlanguage[numerals=western]{arabic}
+\setotherlanguage{english}
+\newfontfamily\arabicfont[Script=Arabic]{IBM Plex Sans Arabic}
+\newfontfamily\englishfont[Ligatures=TeX]{IBM Plex Sans Arabic}   % Latin runs (incl. digits/URLs); TeX ligatures turn `` '' into real quotes
+
+%--- Orphan/widow control ---
+\clubpenalty=10000
+\widowpenalty=10000
+\interlinepenalty=10000
+\emergencystretch=3em           % stretch spacing rather than let a Latin run overflow
+\setlength{\parindent}{0pt}     % no indent on job titles that follow a list
+
+%--- Colors ---
+\definecolor{linkblue}{RGB}{0, 80, 180}
+\definecolor{subtlegray}{RGB}{100, 100, 100}
+
+%--- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    pdfborder={0 0 0},
+    pdftitle={Mahmoud Sameh -- Full-Stack and AI Engineer CV (Arabic)},
+    pdfauthor={Mahmoud Sameh}
+}
+
+%--- Section Formatting ---
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+%--- Custom Commands ---
+\newcommand{\cvsep}{\enspace\textbar\enspace}
+% Latin (left-to-right) run helper
+\newcommand{\en}[1]{\textenglish{#1}}
+% Force a number (decimal/grouped) to stay a single LTR unit in RTL text
+\newcommand{\num}[1]{\textenglish{#1}}
+% A date at the line's far end that drops to the next line whole when the
+% line is too full (The TeXbook's trick), for long course lines
+\newcommand{\cvdate}[1]{\unskip\nobreak\hfill\penalty50\hskip1em\null\nobreak\hfill{\small\textcolor{subtlegray}{\mbox{#1}}}\parfillskip=0pt\finalhyphendemerits=0\par}
+
+%--- List Settings ---
+\setlist[itemize]{rightmargin=1.5em, leftmargin=0pt, itemsep=0pt, parsep=0pt, topsep=2pt}
+
+%--- Page Numbers ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\textcolor{subtlegray}{محمود سامح\cvsep صفحة \thepage\ من \pageref{LastPage}}}
+
+%--- Document Start ---
+\begin{document}
+
+%====================
+% HEADER
+%====================
+\begin{center}
+    {\LARGE \textbf{محمود سامح}} \\[3pt]
+    {\small مطور \en{Full-Stack} ومهندس ذكاء اصطناعي \cvsep أتمتة العمليات والتحول الرقمي} \\[4pt]
+    \textenglish{%
+        \href{mailto:mahmoud@simak.ai}{mahmoud@simak.ai}%
+        \cvsep \mbox{+966\,545\,370\,163}%
+        \cvsep \href{https://mahmoud-sameh.me}{mahmoud-sameh.me}%
+    } \\[2pt]
+    \textenglish{%
+        \href{https://github.com/mah-sam}{github.com/mah-sam}%
+        \cvsep \href{https://linkedin.com/in/mah-sam}{linkedin.com/in/mah-sam}%
+        \cvsep \href{https://labs.simak.ai}{labs.simak.ai}%
+    } \\[2pt]
+    المدينة المنورة، المملكة العربية السعودية
+\end{center}
+
+%====================
+% SUMMARY
+%====================
+\vspace{-4pt}
+\begin{itemize}[rightmargin=1.5em, leftmargin=0pt, itemsep=2pt, parsep=0pt, topsep=2pt]
+    \item \textbf{أبرمج منذ عام 2021}، وكانت بدايتي مع مقرر \textbf{\en{CS50} من جامعة هارفارد} وتخصص \en{Python} من \textbf{جامعة ميشيغان}. أطور اليوم تطبيقات ويب وجوال متكاملة، وأنشرها آليا عبر \en{CI/CD}.
+    \item \textbf{أطلقت خمسة منتجات قائمة اليوم} في سماك لابز، مع خبرة عملية في مراحل التحول الرقمي كاملة ومتطلبات كل مرحلة.
+    \item \textbf{خبرة في بناء المنصات الكبيرة متعددة التطبيقات} وربطها في منظومة واحدة: تطبيقات العميل والتاجر والمندوب ولوحات التحكم، مع بوابات الدفع وواتساب والخرائط، وتشغيلها على خوادم أديرها بنفسي.
+    \item \textbf{نشرت ثلاثة أبحاث عام 2026} في الذكاء الاصطناعي والبرمجيات بمجلات \en{\mbox{IEEE Access}} و\en{\mbox{MDPI Healthcare}} و\en{SoftwareX}، ولي بحث رابع قيد المراجعة في \en{\mbox{IEEE TCAD}}. وكنت ضمن الفريق الفائز في \textbf{هاكاثون إنجاز} من سدايا بجائزة قدرها 150 ألف ريال.
+    \item \textbf{بكالوريوس الهندسة الكهربائية} من الجامعة الإسلامية بالمدينة المنورة (2025)، الأول على الدفعة بمعدل \textbf{\num{4.95}~من~5}.
+    \item مقيم في المدينة المنورة \textbf{بإقامة قابلة للنقل}، و\textbf{مهندس معتمد} لدى الهيئة السعودية للمهندسين (رقم العضوية 1213941).
+\end{itemize}
+
+%====================
+% WORK EXPERIENCE
+%====================
+\section{الخبرات العملية}
+
+\needspace{8\baselineskip}
+\textbf{مطور \en{Full-Stack} رئيسي ومهندس ذكاء اصطناعي} \hfill يونيو 2026 – حتى الآن \\
+\textit{سماك لابز} \hfill المدينة المنورة، المملكة العربية السعودية
+\begin{itemize}
+    \item \textbf{جوار} (\href{https://jiwarstays.com}{\en{jiwarstays.com}}): منصة كبيرة لمقارنة وحجز فنادق مكة المكرمة والمدينة المنورة بست لغات. تعرض 70 فندقا بمسافة المشي إلى الحرم، وبأسعار تقارن بمواقع الحجز الكبرى نحو \num{12,800} مرة يوميا، وللفنادق بوابة تدير منها أسعارها.
+    \item \textbf{ديلفيا} (\href{https://delvia.health}{\en{delvia.health}}): تطبيق صحي بالذكاء الاصطناعي على \en{Google Play} و\en{App Store} والويب بسبع لغات، باشتراكات مدفوعة وبيانات مشفرة. يشرح التحاليل والأعراض، ويتابع كل مؤشر، ويضبط تذكيرات الأدوية من المحادثة.
+    \item وأطور وأدير مشاريع أخرى عديدة، منها: \href{https://simak.ai}{\en{simak.ai}}، منصة تستخرج البيانات من المستندات بوكلاء الذكاء الاصطناعي، صممت للعربية أولا وتقدم نتائجها عبر \en{API}؛ و\href{https://seemadinah.com}{\en{seemadinah.com}} لحجز جولات المدينة المنورة، مؤتمتة بالكامل؛ و\href{https://fastlatex.com}{\en{fastlatex.com}}، محرر \en{LaTeX} في المتصفح للباحثين.
+\end{itemize}
+
+\needspace{5\baselineskip}
+\textbf{مطور \en{Full-Stack} رئيسي ومهندس ذكاء اصطناعي (دوام جزئي)} \hfill فبراير 2026 – حتى الآن \\
+\textit{بركار لتقنية المعلومات} \hfill المدينة المنورة، المملكة العربية السعودية
+\begin{itemize}
+    \item تطوير منصة \textbf{شنة} (\href{https://shannah.app}{\en{shannah.app}}) للأسر المنتجة المرخصة في المملكة، وهي منظومة كبيرة ومتكاملة تضم ثلاثة تطبيقات جوال (للعميل والأسرة المنتجة والمندوب) ولوحة تحكم للإدارة.
+    \item من مزاياها: لوحة تحكم للإدارة، وتتبع الطلبات لحظيا، والدفع عبر مدى، وتسجيل الدخول برمز التحقق (\en{OTP})، والإشعارات والبريد الإلكتروني. وينشر كل تحديث آليا بعد اجتياز الاختبارات، دون أي توقف للخدمة.
+\end{itemize}
+
+\needspace{5\baselineskip}
+\textbf{مهندس ذكاء اصطناعي (تدريب بدوام كامل)} \hfill أكتوبر 2025 – فبراير 2026 \\
+\textit{شركة عاجل للتقنية المالية} \hfill الرياض، المملكة العربية السعودية (هجين)
+\begin{itemize}
+    \item بناء بنية تحتية للذكاء الاصطناعي تؤتمت تقييم المخاطر الائتمانية وتقلل الحاجة إلى المراجعة اليدوية.
+    \item تطوير خط معالجة لهندسة الخصائص (\en{Feature Engineering}) يستخلص التحليلات المالية من بيانات الطلبات الخام.
+    \item تدريب نماذج التصنيف واستخلاص البيانات ونشرها في بيئة الإنتاج وفق منهجية \en{MLOps}.
+    \item العمل حلقة وصل بين خبراء الائتمان وفريق الذكاء الاصطناعي، وتحويل ملاحظاتهم إلى تحسينات في النماذج.
+\end{itemize}
+
+\needspace{5\baselineskip}
+\textbf{باحث متدرب (تدريب بدوام كامل)} \hfill يونيو 2025 – أغسطس 2025 \\
+\textit{جامعة الملك فهد للبترول والمعادن} \hfill الظهران، المملكة العربية السعودية (حضوري)
+\begin{itemize}
+    \item تطوير المنظومة البرمجية كاملة لجهاز التصوير فائق الطيفية بالمسح الخطي (\en{push-broom}) في المختبر: تطبيق \en{Python} واحد يتحكم بالكاميرا ويزامن المحرك الخطوي ويلتقط البيانات، وواجهة رسومية مفتوحة المصدر (\en{PyQt6}) للمعايرة وبناء المكعب الطيفي، نشرت في مجلة \en{SoftwareX}.
+    \item تصميم بروتوكول التجارب وخطة إدارة البيانات لمجموعة بيانات جديدة لثمار التمور بالتصوير فائق الطيفية.
+\end{itemize}
+
+%====================
+% SKILLS
+%====================
+\needspace{6\baselineskip}
+\section{المهارات}
+
+\textbf{الذكاء الاصطناعي:} وكلاء النماذج اللغوية واستدعاء الأدوات، \en{RAG}، هندسة الأوامر، الرؤية الحاسوبية، \en{PyTorch}، \en{MLOps} \\
+\textbf{الويب والجوال:} \LR{Python, TypeScript, PHP; React, Next.js, React Native, Node.js, FastAPI, Django, Laravel} \\
+\textbf{البنية التحتية:} خوادم \en{Linux}، \LR{Docker, Nginx, PostgreSQL, Redis, CI/CD}، الاختبارات الآلية، \en{GCP} \\
+\textbf{التكاملات:} مدى و\en{Apple Pay} و\en{STC Pay} عبر \en{EdfaPay}، بوابات الدفع، الفوترة الإلكترونية (فاتورة)، التحقق برمز \en{OTP}، واتساب، الخرائط، التحديثات اللحظية، تعدد اللغات، النشر على متاجر التطبيقات
+
+%====================
+% EDUCATION
+%====================
+\needspace{5\baselineskip}
+\section{التعليم}
+
+\textbf{بكالوريوس العلوم في الهندسة الكهربائية} \hfill أغسطس 2020 – يونيو 2025 \\
+\textit{الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية}
+\begin{itemize}
+    \item المعدل \num{4.95} من 5 مع مرتبة الشرف الأولى، الأول على الدفعة (\href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Transcript.pdf}{السجل الأكاديمي}). اللغات: العربية (اللغة الأم)، والإنجليزية بدرجة \textbf{\num{8.0}} في اختبار \en{IELTS} الأكاديمي (\href{https://drive.google.com/file/d/1XNIae4_Nk_kf3iOh6QK0ZJT7tzAMEPo4}{الشهادة}).
+\end{itemize}
+
+%====================
+% PUBLICATIONS  (entries kept in English, LTR)
+%====================
+\needspace{5\baselineskip}
+\section{الأبحاث المنشورة}
+
+\begin{english}
+\sloppy
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt, label={[\arabic*]}]
+    \item A.\ M.\ Alenezi, \underline{\textbf{M.\ Sameh}}, M.\ Aljohani, and H.\ S.\ Alharbi, ``Predicting emergency department patient arrivals at hospitals using machine learning techniques,'' \textit{MDPI Healthcare}, 2026, doi: \href{https://doi.org/10.3390/healthcare14091191}{\mbox{10.3390/healthcare14091191}}.
+    \item A.\ BenAbdennour, \underline{\textbf{M.\ Sameh}}, B.\ A.\ Khawaja, A.\ K.\ Vallappil, A.\ M.\ Alenezi, Q.\ H.\ Abbasi, and S.\ Qazi, ``Real-time human fall detection from video using YOLOv11 with pose estimation: A paradigm shift toward efficient transformer-based architectures,'' \textit{IEEE Access}, 2026, doi: \href{https://doi.org/10.1109/ACCESS.2026.3674843}{\mbox{10.1109/ACCESS.2026.3674843}}.
+    \item \underline{\textbf{M.\ Sameh}}, A.\ Hussein, and A.\ AlBeladi, ``HSI Control Suite: An integrated GUI for operating and acquiring data from DIY push-broom hyperspectral imaging systems,'' \textit{SoftwareX}, 2026, doi: \href{https://doi.org/10.1016/j.softx.2026.102680}{\mbox{10.1016/j.softx.2026.102680}}.
+    \item \underline{\textbf{M.\ Sameh}}, A.\ BenAbdennour, and J.\ K.\ Ali, ``Efficiently adapting SAM 2 for automated schematic capture from hand-drawn circuit diagrams,'' \textit{IEEE Trans.\ on CAD of Integrated Circuits and Systems}, no.\ TCAD-2025-0847, revision under preparation. (\href{https://docs.google.com/document/d/1F6Xp7tv1xqBt4ojfr0OUyZ-czaBAweY8-Oc1IMQmPW4/edit?usp=sharing}{Abstract})
+\end{enumerate}
+\end{english}
+
+%====================
+% COURSES
+%====================
+\needspace{4\baselineskip}
+\section{الدورات التدريبية}
+
+\begin{itemize}
+    \item \href{https://drive.google.com/file/d/1ac0k426s2n_2xGi4S_94i1GXu-SInNdP}{جامعة الملك فهد للبترول والمعادن: مهارات البحث العلمي} (دورة 10 ساعات) \hfill {\small\textcolor{subtlegray}{يونيو 2025}}
+    \item أكاديمية \en{KAUST}: \href{https://drive.google.com/file/d/1PmtHOIsClAmkJRSYVuh4JTqRT2wR0jRy}{مقدمة في الذكاء الاصطناعي} و\href{https://drive.google.com/file/d/1rHS5PM1B7ybo28bhWVvomUxvcA3THdSQ}{الذكاء الاصطناعي المتقدم} (اجتياز المراحل الثلاث، وضمن أفضل 100) \cvdate{يناير – يونيو 2024}
+    \item \href{https://drive.google.com/file/d/1G_3iRQgpgv_3s9dKEcYYTLn4n6ER897o}{أساسيات منهجية المسح في البحث العلمي} \hfill {\small\textcolor{subtlegray}{أبريل 2024}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/ZNPZ3QTJP4DR}{تخصص الرياضيات لتعلم الآلة وعلم البيانات} (دورتان) \hfill {\small\textcolor{subtlegray}{أكتوبر 2023}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/XBWLJMSRCNCS}{تخصص التعلم العميق} (5 دورات، \en{deeplearning.ai}) \hfill {\small\textcolor{subtlegray}{أغسطس 2022 – أغسطس 2023}}
+    \item \en{Harvard CS50}: \href{https://cs50.harvard.edu/certificates/34fb726e-df28-4e23-b51a-567465d2ba36}{الذكاء الاصطناعي بلغة \en{Python}}، \href{https://cs50.harvard.edu/certificates/a7046c46-5173-4d85-9b46-4e80d49e9e5f}{مقدمة في علوم الحاسب}، \href{https://cs50.harvard.edu/certificates/a5b061d3-6096-4f6f-95f2-5abaf5068b45}{فهم التقنية} \hfill {\small\textcolor{subtlegray}{يوليو 2021 – أغسطس 2022}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/K9KVLDVQXKPH}{تخصص \en{Python} من جامعة ميشيغان} (5 دورات) \hfill {\small\textcolor{subtlegray}{ديسمبر 2020 – مايو 2021}}
+    \item \href{https://drive.google.com/file/d/1Qld1C9ls_WXaPRMBtj52VcwJe99sWPue}{برنامج ريادة الأعمال} (دورة مكثفة 36 ساعة) \hfill {\small\textcolor{subtlegray}{أبريل 2021}}
+\end{itemize}
+\noindent القائمة الكاملة مع الشهادات: \href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Certificates.pdf}{رابط مباشر}
+
+%====================
+% PARTICIPATION & RECOGNITION
+%====================
+\section{المشاركات والتقديرات}
+
+\begin{itemize}
+    \item أرامكو وهيئة البحث والتطوير والابتكار: برنامج الابتكار المشترك في الذكاء الاصطناعي (\href{https://drive.google.com/file/d/1nK80cLlYmrL7zdheAk0iBbEg5E7hZLQ1}{الشهادة}) \hfill {\small\textcolor{subtlegray}{سبتمبر 2025}}
+    \item ثاني أفضل مشروع تخرج في الذكاء الاصطناعي على مستوى الجامعة \hfill {\small\textcolor{subtlegray}{يونيو 2025}}
+    \item تقدير التفوق الأكاديمي (\href{https://drive.google.com/file/d/1uWwoPLUG6_SnSjrmVi59E9qlraesoGZN}{الشهادة}) \hfill {\small\textcolor{subtlegray}{مايو 2025}}
+    \item خطاب شكر وتقدير لإعادة تصميم مختبر التحكم (\href{https://drive.google.com/file/d/1U9wT50v8ILNLe8uOIA3PEqst3398xWAI}{الخطاب}) \hfill {\small\textcolor{subtlegray}{أبريل 2025}}
+    \item المهرجان الثقافي الدولي الثالث عشر (\href{https://drive.google.com/file/d/11go0R0-DrOSXo_JHKjosuXk-_3gTVG38}{الشهادة}) \hfill {\small\textcolor{subtlegray}{أبريل 2025}}
+    \item مسابقات يوم الهندسة بجامعة الملك سعود (\href{https://drive.google.com/file/d/1yqjpORplfalYprRufce9tcu6ARD4IiX7}{الشهادة}) \hfill {\small\textcolor{subtlegray}{فبراير 2025}}
+    \item هاكاثون إنجاز من سدايا، ضمن الفريق الفائز بجائزة 150 ألف ريال (\href{https://drive.google.com/file/d/1Sf54DT8y95k4F92S2wiBXaH75mxIL_mk}{الشهادة 1}) (\href{https://drive.google.com/file/d/1aL0fQ2zMIULmd_scjSJOl4Cgo_PJy3ho}{الشهادة 2}) \hfill {\small\textcolor{subtlegray}{يناير 2025}}
+    \item أولمبياد الروبوت العالمي \en{WRO} السعودية 2023، فئة \en{RoboSport} (\href{https://drive.google.com/file/d/1zBxdX8rtewzGz0tqwLYWdWaltRhbXjqd}{الشهادة}) \hfill {\small\textcolor{subtlegray}{أكتوبر 2023}}
+\end{itemize}
+
+\end{document}

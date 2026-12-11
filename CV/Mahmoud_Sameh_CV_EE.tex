@@ -1,0 +1,209 @@
+%-------------------------
+% Mahmoud Sameh - Professional CV
+% Focused on Electrical / Control Engineering
+% LaTeX Source
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+
+%--- Packages ---
+\usepackage[margin=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}           % Palatino font — cleaner academic look
+\usepackage{microtype}          % Better justification, prevents bad hyphenation
+\usepackage{parskip}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+%--- Orphan/widow control & ATS no-hyphenation ---
+\clubpenalty=10000
+\widowpenalty=10000
+\interlinepenalty=10000
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+%--- Colors ---
+\definecolor{linkblue}{RGB}{0, 80, 180}
+\definecolor{subtlegray}{RGB}{100, 100, 100}
+
+%--- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    pdfborder={0 0 0},
+    pdftitle={Mahmoud Sameh -- CV},
+    pdfauthor={Mahmoud Sameh}
+}
+
+%--- Section Formatting ---
+\titleformat{\section}
+  {\large\bfseries\scshape}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+%--- Custom Commands ---
+\newcommand{\cvsep}{\enspace\textbar\enspace}
+
+%--- List Settings ---
+\setlist[itemize]{leftmargin=1.5em, itemsep=1pt, parsep=0pt, topsep=2pt}
+
+%--- Page Numbers ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\textcolor{subtlegray}{Mahmoud Sameh\cvsep Page \thepage\ of \pageref{LastPage}}}
+
+%--- Document Start ---
+\begin{document}
+
+%====================
+% HEADER
+%====================
+\begin{center}
+    {\LARGE \textbf{Mahmoud Sameh}} \\[4pt]
+    \href{mailto:mahmoud@simak.ai}{mahmoud@simak.ai}
+    \cvsep +966\,545\,370\,163
+    \cvsep Madinah, Saudi Arabia
+    \cvsep \href{https://mahmoud-sameh.me}{mahmoud-sameh.me} \\[2pt]
+    \href{https://github.com/mah-sam}{github.com/mah-sam}
+    \cvsep \href{https://linkedin.com/in/mah-sam}{linkedin.com/in/mah-sam}
+    \cvsep \href{https://www.kaggle.com/mah01sam/code}{kaggle.com/mah01sam/code}
+\end{center}
+
+%====================
+% SUMMARY
+%====================
+\vspace{-4pt}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt]
+    \item \textbf{Electrical Engineer} specializing in Control Systems \& Automation, graduated \textbf{top of class} in 2025 with a \textbf{4.95/5 GPA} from Islamic University of Madinah; SCE-accredited; IELTS Band~8.0.
+    \item Applies AI to electrical engineering, in circuit analysis and hyperspectral imaging; graduation project \textbf{CircuitVision} converts circuit-diagram images into simulation-ready circuits (2nd Best AI Graduation Project). Three published papers, one under review.
+    \item Applied control methods (PID, MPC, System Identification, Fuzzy Logic) on real hardware and redesigned the university's Control Systems lab; co-winner of \textbf{SDAIA's Enjaz Hackathon} (150K~SAR).
+\end{itemize}
+
+%====================
+% EDUCATION
+%====================
+\section{Education}
+
+\textbf{Bachelor of Science (B.S.) in Electrical Engineering} \hfill August 2020 -- June 2025 \\
+\textit{Islamic University of Madinah, Madinah, Saudi Arabia}
+\begin{itemize}
+    \item GPA 4.95/5, First Class Honors (\href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Transcript.pdf}{Academic Record}) (\href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Certificates.pdf}{External Courses})
+    \item Accredited Engineer, Saudi Council of Engineers (SCE), Membership No.\ 1213941
+    \item Arabic native; IELTS Academic \textbf{8.0} (L 8.5, R 8.5, W 7.0, S 7.0) (\href{https://drive.google.com/file/d/1XNIae4_Nk_kf3iOh6QK0ZJT7tzAMEPo4}{Certificate})
+\end{itemize}
+
+%====================
+% GRADUATION PROJECT
+%====================
+\section{Graduation Project}
+
+\textbf{CircuitVision: AI for Electrical Circuit Analysis} \hfill 2025 \\
+\textit{2nd Best AI Graduation Project, university-wide}\cvsep \href{https://github.com/JKc66/CircuitVision}{GitHub}
+\begin{itemize}
+    \item Converts hand-drawn, photographed or printed circuit diagrams into SPICE simulation files and computes the circuit's voltages and currents, automating manual schematic entry.
+    \item Fine-tuned YOLOv11 for component detection (mAP-50 0.93) and SAM~2 for wire segmentation (98.7\% accuracy from only 267 images); a custom node-analysis algorithm reconstructs the circuit's connections, and Gemini extracts component values.
+    \item The SAM~2 adaptation is the basis of the \textit{IEEE TCAD} manuscript [4].
+\end{itemize}
+
+%====================
+% WORK EXPERIENCE
+%====================
+\section{Work Experience}
+
+\needspace{6\baselineskip}
+\textbf{AI Engineer (Full-time Internship)} \hfill October 2025 -- February 2026 \\
+\textit{Aajil Fintech}
+\begin{itemize}
+    \item Built AI infrastructure that automates credit-risk assessment: a feature-engineering pipeline for raw application data, and classification and extraction models trained and deployed end to end.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{AI Co-Innovation Program} \hfill September 2025 \\
+\textit{Aramco \& RDIA}
+\begin{itemize}
+    \item Applied hyperspectral imaging and deep learning to methane detection from remote sensors.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{Research Intern (Full-time Internship)} \hfill June 2025 -- August 2025 \\
+\textit{King Fahd University of Petroleum and Minerals}
+\begin{itemize}
+    \item Built the software for the lab's push-broom HSI rig, with camera control, stepper-motor synchronization and data acquisition in one Python application, and designed the protocol for a new hyperspectral dataset of date fruits.
+    \item Created an open-source PyQt6 GUI for hyperspectral calibration and analysis, published as a first-author paper in \textit{SoftwareX} [1].
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{Maintenance Engineer (Summer Internship)} \hfill June 2024 -- August 2024 \\
+\textit{Islamic University of Madinah, Maintenance Department}
+\begin{itemize}
+    \item Supported HVAC maintenance (chillers, air-handling units, split units) and electrical troubleshooting of motors, control panels and thermostat/BMS controls.
+\end{itemize}
+
+%====================
+% PUBLICATIONS
+%====================
+\section{Publications}
+
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt, parsep=0pt, topsep=2pt, label={[\arabic*]}]
+
+    \item \underline{\textbf{M.\ Sameh}}, A.\ Hussein, and A.\ AlBeladi, ``HSI Control Suite: An integrated GUI for operating and acquiring data from DIY push-broom hyperspectral imaging systems,'' \textit{SoftwareX}, 2026, doi: \href{https://doi.org/10.1016/j.softx.2026.102680}{10.1016/j.softx.2026.102680}.
+
+    \item A.\ M.\ Alenezi, \underline{\textbf{M.\ Sameh}}, M.\ Aljohani, and H.\ S.\ Alharbi, ``Predicting emergency department patient arrivals at hospitals using machine learning techniques,'' \textit{MDPI Healthcare}, 2026, doi: \href{https://doi.org/10.3390/healthcare14091191}{10.3390/healthcare14091191}.
+
+    \item A.\ BenAbdennour, \underline{\textbf{M.\ Sameh}}, B.\ A.\ Khawaja, A.\ K.\ Vallappil, A.\ M.\ Alenezi, Q.\ H.\ Abbasi, and S.\ Qazi, ``Real-time human fall detection from video using YOLOv11 with pose estimation: A paradigm shift toward efficient transformer-based architectures,'' \textit{IEEE Access}, 2026, doi: \href{https://doi.org/10.1109/ACCESS.2026.3674843}{10.1109/ACCESS.2026.3674843}.
+
+    \item \underline{\textbf{M.\ Sameh}}, A.\ BenAbdennour, and J.\ K.\ Ali, ``Efficiently adapting SAM 2 for automated schematic capture from hand-drawn circuit diagrams,'' \textit{IEEE Trans.\ on CAD of Integrated Circuits and Systems}, no.\ TCAD-2025-0847, revision under preparation. [\href{https://docs.google.com/document/d/1F6Xp7tv1xqBt4ojfr0OUyZ-czaBAweY8-Oc1IMQmPW4/edit?usp=sharing}{Abstract}]
+
+\end{enumerate}
+
+%====================
+% SKILLS
+%====================
+\section{Skills}
+
+\textbf{Control \& Automation:} PID, MPC, Fuzzy Logic, System Identification, PLC (Ladder Logic), HIL, DSP \\
+\textbf{Hardware:} Raspberry Pi, Arduino, DC/Stepper Motor Control, MATLAB/Simulink, AutoCAD \\
+\textbf{AI \& Software:} Python, PyTorch, OpenCV, YOLOv11, SAM~2, Hyperspectral Imaging, C/C++, Git
+
+%====================
+% COURSES
+%====================
+\section{Courses}
+
+\begin{itemize}
+    \item \href{https://drive.google.com/file/d/1ac0k426s2n_2xGi4S_94i1GXu-SInNdP}{KFUPM: Research Skills} (10-Hour Course) \hfill {\small\textcolor{subtlegray}{June 2025}}
+    \item KAUST Academy: \href{https://drive.google.com/file/d/1PmtHOIsClAmkJRSYVuh4JTqRT2wR0jRy}{Intro to AI} \& \href{https://drive.google.com/file/d/1rHS5PM1B7ybo28bhWVvomUxvcA3THdSQ}{Advanced AI} (All 3 Stages, Top 100) \hfill {\small\textcolor{subtlegray}{January -- June 2024}}
+    \item \href{https://cs50.harvard.edu/certificates/34fb726e-df28-4e23-b51a-567465d2ba36}{Harvard CS50: AI with Python}, \href{https://cs50.harvard.edu/certificates/a7046c46-5173-4d85-9b46-4e80d49e9e5f}{Intro to CS}, \href{https://cs50.harvard.edu/certificates/a5b061d3-6096-4f6f-95f2-5abaf5068b45}{Understanding Technology} \hfill {\small\textcolor{subtlegray}{July 2021 -- August 2022}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/K9KVLDVQXKPH}{University of Michigan: Python Specialization} (5 Courses) \hfill {\small\textcolor{subtlegray}{December 2020 -- May 2021}}
+\end{itemize}
+\noindent Four more courses and all certificates: \href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Certificates.pdf}{Full List}
+
+%====================
+% PARTICIPATION & ACKNOWLEDGMENT
+%====================
+\section{Participation \& Acknowledgment}
+
+\begin{itemize}
+    \item Aramco \& RDIA: AI Co-Innovation (\href{https://drive.google.com/file/d/1nK80cLlYmrL7zdheAk0iBbEg5E7hZLQ1}{Certificate}) \hfill {\small\textcolor{subtlegray}{September 2025}}
+    \item Acknowledgment of Academic Excellence (\href{https://drive.google.com/file/d/1uWwoPLUG6_SnSjrmVi59E9qlraesoGZN}{Certificate}) \hfill {\small\textcolor{subtlegray}{May 2025}}
+    \item Letter of Appreciation, Control Lab Redesign (\href{https://drive.google.com/file/d/1U9wT50v8ILNLe8uOIA3PEqst3398xWAI}{Letter}) \hfill {\small\textcolor{subtlegray}{April 2025}}
+    \item 13th International Cultural Festival (\href{https://drive.google.com/file/d/11go0R0-DrOSXo_JHKjosuXk-_3gTVG38}{Certificate}) \hfill {\small\textcolor{subtlegray}{April 2025}}
+    \item KSU Engineering Day Competitions (\href{https://drive.google.com/file/d/1yqjpORplfalYprRufce9tcu6ARD4IiX7}{Certificate}) \hfill {\small\textcolor{subtlegray}{February 2025}}
+    \item Enjaz Hackathon (\href{https://drive.google.com/file/d/1Sf54DT8y95k4F92S2wiBXaH75mxIL_mk}{Certificate 1}) (\href{https://drive.google.com/file/d/1aL0fQ2zMIULmd_scjSJOl4Cgo_PJy3ho}{Certificate 2}) \hfill {\small\textcolor{subtlegray}{January 2025}}
+    \item WRO Saudi 2023 RoboSport (\href{https://drive.google.com/file/d/1zBxdX8rtewzGz0tqwLYWdWaltRhbXjqd}{Certificate}) \hfill {\small\textcolor{subtlegray}{October 2023}}
+    \item International Conference on Cyber Terrorism (\href{https://drive.google.com/file/d/1DEWFjuyaYwk1IP00cqpmQC7vgaG10q9M}{Certificate}) \hfill {\small\textcolor{subtlegray}{December 2022}}
+\end{itemize}
+
+\end{document}

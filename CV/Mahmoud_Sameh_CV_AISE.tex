@@ -1,0 +1,218 @@
+%-------------------------
+% Mahmoud Sameh - Professional CV (AISE, AI and full stack, extended)
+% The two-page /ais as it stood before the 6 December 2026 update, with
+% courses, recognition and full citations, restored on 9 December 2026.
+% The employment entries and the email match the one-page /ais
+% (Mahmoud_Sameh_CV_AIS.tex).
+% LaTeX Source
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+
+%--- Packages ---
+\usepackage[top=0.6in,bottom=0.6in,left=0.75in,right=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}           % Palatino font
+\usepackage{microtype}          % Better justification, prevents bad hyphenation
+\usepackage{parskip}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+%--- Orphan/widow control & ATS no-hyphenation ---
+\clubpenalty=10000
+\widowpenalty=10000
+\interlinepenalty=10000
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em           % stretch spacing rather than let a no-break domain overflow
+\hyphenation{hyperspectral SoftwareX} % keep these whole for ATS keyword matching
+
+%--- Colors ---
+\definecolor{linkblue}{RGB}{0, 80, 180}
+\definecolor{subtlegray}{RGB}{100, 100, 100}
+
+%--- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    pdfborder={0 0 0},
+    pdftitle={Mahmoud Sameh -- Full-Stack and AI Engineer CV},
+    pdfauthor={Mahmoud Sameh}
+}
+
+%--- Section Formatting ---
+\titleformat{\section}
+  {\large\bfseries\scshape}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+%--- Custom Commands ---
+\newcommand{\cvsep}{\enspace\textbar\enspace}
+
+%--- List Settings ---
+\setlist[itemize]{leftmargin=1.5em, itemsep=0pt, parsep=0pt, topsep=2pt}
+
+%--- Page Numbers ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\textcolor{subtlegray}{Mahmoud Sameh\cvsep Page \thepage\ of \pageref{LastPage}}}
+
+%--- Document Start ---
+\begin{document}
+
+%====================
+% HEADER
+%====================
+\begin{center}
+    {\LARGE \textbf{Mahmoud Sameh}} \\[3pt]
+    {\small Full-Stack \& AI Engineer \cvsep Automation \& Digital Transformation} \\[4pt]
+    \href{mailto:hi@mahmoud-sameh.me}{hi@mahmoud-sameh.me}
+    \cvsep +966\,545\,370\,163
+    \cvsep Madinah, Saudi Arabia
+    \cvsep \href{https://mahmoud-sameh.me}{mahmoud-sameh.me} \\[2pt]
+    \href{https://github.com/mah-sam}{github.com/mah-sam}
+    \cvsep \href{https://linkedin.com/in/mah-sam}{linkedin.com/in/mah-sam}
+    \cvsep \href{https://labs.simak.ai}{labs.simak.ai}
+\end{center}
+
+%====================
+% SUMMARY
+%====================
+\vspace{-4pt}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt]
+    \item \textbf{Building software since 2021}, trained through \textbf{Harvard CS50} and the \textbf{University of Michigan} Python Specialization; ships full-stack web and mobile apps with automated CI/CD.
+    \item \textbf{Five products live in production}, built and run at Simak Labs, with deep experience of every step of digital transformation and what each one needs.
+    \item \textbf{Integrates large, multi-app platforms end to end}: customer, vendor and driver apps and admin dashboards, with payments, WhatsApp and maps, on self-managed production servers.
+    \item \textbf{Published on AI and software in 2026} (IEEE Access, MDPI Healthcare, SoftwareX; one paper under review at IEEE TCAD). Co-winner of \textbf{SDAIA's Enjaz Hackathon} (150K~SAR).
+    \item \textbf{B.S. Electrical Engineering}, top of class (GPA \textbf{4.95/5}), Islamic University of Madinah, 2025.
+    \item \textbf{Transferable iqama}; accredited engineer, \textbf{Saudi Council of Engineers (No.~1213941)}.
+\end{itemize}
+
+%====================
+% WORK EXPERIENCE (same entries as Mahmoud_Sameh_CV_AIS.tex)
+%====================
+\section{Work Experience}
+
+\needspace{8\baselineskip}
+\textbf{Full-Stack \& AI Engineer} \hfill June 2026 -- Present \\
+\textit{Simak Labs} \hfill Madinah, Saudi Arabia
+\begin{itemize}
+    \item \textbf{Jiwar (\href{https://jiwarstays.com}{jiwarstays.com}):} Built a 6-language hotel comparison and booking platform using \textbf{Next.js, React, Tailwind CSS, and Medusa}, with a hotelier pricing portal and automated rate checks across 70 hotels ($\sim$12,800 checks/day).
+    \item \textbf{Delvia Health (\href{https://delvia.health}{delvia.health}):} Engineered a cross-platform AI health agent (\textbf{Expo React Native, TypeScript, Laravel}) on Google Play, TestFlight, and web in 7 RTL/LTR languages with encrypted records, paid plans, and \textbf{GitHub Actions} CI/CD with OTA updates.
+    \item \textbf{Simak (\href{https://simak.ai}{simak.ai}):} Architected an Arabic-first agentic document-extraction API (\textbf{FastAPI, Next.js, Docker, GCP}) using structured-output LLMs, two-pass verification, human-in-the-loop grounding, and \textbf{300+ automated tests}.
+\end{itemize}
+
+\needspace{5\baselineskip}
+\textbf{Full-Stack Engineer (Part-time)} \hfill February 2026 -- December 2026 \\
+\textit{Birkar Tech} \hfill Madinah, Saudi Arabia
+\begin{itemize}
+    \item Engineered \textbf{Shannah (\href{https://shannah.app}{shannah.app})}, an Arabic-first home-cook marketplace spanning \textbf{three React Native apps} (customer, vendor, driver), a \textbf{Vue~3} admin dashboard, and a \textbf{Laravel~12} REST API with \textbf{Laravel Reverb WebSockets} for live order tracking.
+    \item Implemented \textbf{Mada} payments, \textbf{ZATCA}-aligned inclusive VAT and server-authoritative order totals, OTP login, push notifications, and zero-downtime tested release pipelines.
+\end{itemize}
+
+\needspace{5\baselineskip}
+\textbf{AI Engineer (Full-time Internship)} \hfill October 2025 -- February 2026 \\
+\textit{Aajil Fintech} \hfill Riyadh, Saudi Arabia (Hybrid)
+\begin{itemize}
+    \item Built \textbf{Python} AI pipelines to automate credit risk assessment and generate structured financial analyses from raw data.
+    \item Trained and deployed classification and extraction models with end-to-end MLOps, turning credit SME feedback into model updates.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Research Intern (Full-time Internship)} \hfill June 2025 -- August 2025 \\
+\textit{King Fahd University of Petroleum and Minerals} \hfill Dhahran, Saudi Arabia (On-site)
+\begin{itemize}
+    \item Built the \textbf{Python} hardware control stack and open-source \textbf{PyQt6} GUI for push-broom hyperspectral imaging (camera control, stepper synchronization, calibration, cube assembly), published in \textit{SoftwareX}, and designed the data protocol for a date-fruit HSI dataset.
+\end{itemize}
+
+%====================
+% SKILLS
+%====================
+\needspace{3\baselineskip}
+\section{Skills}
+
+% Each line is its own paragraph so the block can break across pages
+% (\interlinepenalty=10000 forbids breaks inside a paragraph).
+\begingroup
+\setlength{\parskip}{1pt}
+\vspace{4pt}
+\textbf{AI:} LLM agents and tool calling, RAG, prompt engineering, computer vision, PyTorch, MLOps
+
+\textbf{Full-Stack:} Python, TypeScript, PHP; React, Next.js, React Native, Node.js, FastAPI, Django, Laravel
+
+\textbf{Infrastructure:} Linux servers, Docker, Nginx, PostgreSQL, Redis, CI/CD, automated testing, GCP
+
+\textbf{Integrations:} Mada, Apple Pay and STC Pay (EdfaPay), payment portals, ZATCA e-invoicing, OTP login, WhatsApp, maps, real-time updates, Arabic and multilingual apps, app store releases
+\endgroup
+
+%====================
+% EDUCATION
+%====================
+\needspace{5\baselineskip}
+\section{Education}
+
+\textbf{Bachelor of Science (B.S.) in Electrical Engineering} \hfill August 2020 -- June 2025 \\
+\textit{Islamic University of Madinah, Madinah, Saudi Arabia}
+\begin{itemize}
+    \item GPA 4.95/5, top of class, First Class Honors (\href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Transcript.pdf}{Academic Record}). Languages: Arabic (native), English (IELTS Academic Band \textbf{8.0}, \href{https://drive.google.com/file/d/1XNIae4_Nk_kf3iOh6QK0ZJT7tzAMEPo4}{Certificate}).
+\end{itemize}
+
+%====================
+% PUBLICATIONS
+%====================
+\needspace{5\baselineskip}
+\section{Publications}
+
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt, label={[\arabic*]}]
+    \item A.\ M.\ Alenezi, \underline{\textbf{M.\ Sameh}}, M.\ Aljohani, and H.\ S.\ Alharbi, ``Predicting emergency department patient arrivals at hospitals using machine learning techniques,'' \textit{MDPI Healthcare}, 2026, doi: \href{https://doi.org/10.3390/healthcare14091191}{\mbox{10.3390/healthcare14091191}}.
+    \item A.\ BenAbdennour, \underline{\textbf{M.\ Sameh}}, B.\ A.\ Khawaja, A.\ K.\ Vallappil, A.\ M.\ Alenezi, Q.\ H.\ Abbasi, and S.\ Qazi, ``Real-time human fall detection from video using YOLOv11 with pose estimation: A paradigm shift toward efficient transformer-based architectures,'' \textit{IEEE Access}, 2026, doi: \href{https://doi.org/10.1109/ACCESS.2026.3674843}{\mbox{10.1109/ACCESS.2026.3674843}}.
+    \item \underline{\textbf{M.\ Sameh}}, A.\ Hussein, and A.\ AlBeladi, ``HSI Control Suite: An integrated GUI for operating and acquiring data from DIY push-broom hyperspectral imaging systems,'' \textit{SoftwareX}, 2026, doi: \href{https://doi.org/10.1016/j.softx.2026.102680}{\mbox{10.1016/j.softx.2026.102680}}.
+    \item \underline{\textbf{M.\ Sameh}}, A.\ BenAbdennour, and J.\ K.\ Ali, ``Efficiently adapting SAM 2 for automated schematic capture from hand-drawn circuit diagrams,'' \textit{IEEE Trans.\ on CAD of Integrated Circuits and Systems}, no.\ TCAD-2025-0847, revision under preparation. (\href{https://docs.google.com/document/d/1F6Xp7tv1xqBt4ojfr0OUyZ-czaBAweY8-Oc1IMQmPW4/edit?usp=sharing}{Abstract})
+\end{enumerate}
+
+%====================
+% COURSES
+%====================
+\needspace{4\baselineskip}
+\section{Courses}
+
+\begin{itemize}
+    \item \href{https://drive.google.com/file/d/1ac0k426s2n_2xGi4S_94i1GXu-SInNdP}{KFUPM: Research Skills} (10-Hour Course) \hfill {\small\textcolor{subtlegray}{June 2025}}
+    \item KAUST Academy: \href{https://drive.google.com/file/d/1PmtHOIsClAmkJRSYVuh4JTqRT2wR0jRy}{Intro to AI} \& \href{https://drive.google.com/file/d/1rHS5PM1B7ybo28bhWVvomUxvcA3THdSQ}{Advanced AI} (top 100 nationally; all 3 stages) \hfill {\small\textcolor{subtlegray}{January -- June 2024}}
+    \item \href{https://drive.google.com/file/d/1G_3iRQgpgv_3s9dKEcYYTLn4n6ER897o}{Essentials of Survey Methodology in Scientific Research} \hfill {\small\textcolor{subtlegray}{April 2024}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/ZNPZ3QTJP4DR}{Mathematics for ML \& Data Science Specialization} (2 Courses) \hfill {\small\textcolor{subtlegray}{October 2023}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/XBWLJMSRCNCS}{Deep Learning Specialization} (5 Courses, deeplearning.ai) \hfill {\small\textcolor{subtlegray}{August 2022 -- August 2023}}
+    \item \href{https://cs50.harvard.edu/certificates/34fb726e-df28-4e23-b51a-567465d2ba36}{Harvard CS50: AI with Python}, \href{https://cs50.harvard.edu/certificates/a7046c46-5173-4d85-9b46-4e80d49e9e5f}{Intro to CS}, \href{https://cs50.harvard.edu/certificates/a5b061d3-6096-4f6f-95f2-5abaf5068b45}{Understanding Technology} \hfill {\small\textcolor{subtlegray}{July 2021 -- August 2022}}
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/K9KVLDVQXKPH}{Michigan Python Specialization} (5 Courses) \hfill {\small\textcolor{subtlegray}{December 2020 -- May 2021}}
+    \item \href{https://drive.google.com/file/d/1Qld1C9ls_WXaPRMBtj52VcwJe99sWPue}{Entrepreneurship Program} (36-Hour Intensive) \hfill {\small\textcolor{subtlegray}{April 2021}}
+\end{itemize}
+\noindent Full list with certificates: \href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Certificates.pdf}{Direct Link}
+
+%====================
+% PARTICIPATION & RECOGNITION
+%====================
+\section{Participation \& Recognition}
+
+\begin{itemize}
+    \item Aramco \& RDIA: AI Co-Innovation (\href{https://drive.google.com/file/d/1nK80cLlYmrL7zdheAk0iBbEg5E7hZLQ1}{Certificate}) \hfill {\small\textcolor{subtlegray}{September 2025}}
+    \item 2nd Best Graduation Project in AI, university-wide \hfill {\small\textcolor{subtlegray}{June 2025}}
+    \item Acknowledgment of Academic Excellence (\href{https://drive.google.com/file/d/1uWwoPLUG6_SnSjrmVi59E9qlraesoGZN}{Certificate}) \hfill {\small\textcolor{subtlegray}{May 2025}}
+    \item Letter of Appreciation, Control Lab Redesign (\href{https://drive.google.com/file/d/1U9wT50v8ILNLe8uOIA3PEqst3398xWAI}{Letter}) \hfill {\small\textcolor{subtlegray}{April 2025}}
+    \item 13th International Cultural Festival (\href{https://drive.google.com/file/d/11go0R0-DrOSXo_JHKjosuXk-_3gTVG38}{Certificate}) \hfill {\small\textcolor{subtlegray}{April 2025}}
+    \item KSU Engineering Day Competitions (\href{https://drive.google.com/file/d/1yqjpORplfalYprRufce9tcu6ARD4IiX7}{Certificate}) \hfill {\small\textcolor{subtlegray}{February 2025}}
+    \item SDAIA Enjaz Hackathon, co-winner, 150K~SAR (\href{https://drive.google.com/file/d/1Sf54DT8y95k4F92S2wiBXaH75mxIL_mk}{Certificate 1}) (\href{https://drive.google.com/file/d/1aL0fQ2zMIULmd_scjSJOl4Cgo_PJy3ho}{Certificate 2}) \hfill {\small\textcolor{subtlegray}{January 2025}}
+    \item WRO Saudi 2023 RoboSport (\href{https://drive.google.com/file/d/1zBxdX8rtewzGz0tqwLYWdWaltRhbXjqd}{Certificate}) \hfill {\small\textcolor{subtlegray}{October 2023}}
+\end{itemize}
+
+\end{document}

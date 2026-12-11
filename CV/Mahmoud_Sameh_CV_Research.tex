@@ -1,0 +1,245 @@
+%-------------------------
+% Mahmoud Sameh - Professional CV
+% Focused on AI Research
+% LaTeX Source
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+
+%--- Packages ---
+\usepackage[top=0.65in,bottom=0.65in,left=0.75in,right=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}           % Palatino font, cleaner academic look
+\usepackage{microtype}          % Better justification, prevents bad hyphenation
+\usepackage{parskip}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+%--- Orphan/widow control & ATS no-hyphenation ---
+\clubpenalty=10000
+\widowpenalty=10000
+\interlinepenalty=10000
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+%--- Colors ---
+\definecolor{linkblue}{RGB}{0, 80, 180}
+\definecolor{subtlegray}{RGB}{100, 100, 100}
+
+%--- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    pdfborder={0 0 0},
+    pdftitle={Mahmoud Sameh -- Research CV},
+    pdfauthor={Mahmoud Sameh}
+}
+
+%--- Section Formatting (ATS-safe: \MakeUppercase avoids \scshape glyph spacing) ---
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {\MakeUppercase}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{7.5pt}{4pt}
+
+%--- Custom Commands ---
+\newcommand{\cvsep}{\enspace\textbar\enspace}
+
+%--- List Settings ---
+\setlist[itemize]{leftmargin=1.5em, itemsep=1pt, parsep=0pt, topsep=2pt}
+
+%--- Page Numbers ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\textcolor{subtlegray}{Mahmoud Sameh\cvsep Page \thepage\ of \pageref{LastPage}}}
+
+%--- Document Start ---
+\begin{document}
+
+%====================
+% HEADER
+%====================
+\begin{center}
+    {\LARGE \textbf{Mahmoud Sameh}} \\[4pt]
+    \href{mailto:hi@mahmoud-sameh.me}{hi@mahmoud-sameh.me}
+    \cvsep +966\,545\,370\,163
+    \cvsep Saudi Arabia
+    \cvsep \href{https://mahmoud-sameh.me}{mahmoud-sameh.me} \\[2pt]
+    \href{https://github.com/mah-sam}{github.com/mah-sam}
+    \cvsep \href{https://linkedin.com/in/mah-sam}{linkedin.com/in/mah-sam}
+    \cvsep \href{https://www.kaggle.com/mah01sam/code}{kaggle.com/mah01sam/code}
+\end{center}
+
+%====================
+% SUMMARY
+%====================
+\section{Summary}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt]
+    \item AI Researcher and Electrical Engineering graduate (\textbf{top of class}, \textbf{4.95/5 GPA}, Islamic University of Madinah, 2025); \textbf{IELTS Band~8.0}.
+    \item Research in foundation model adaptation, computer vision, and applied ML; \textbf{three published papers} and \textbf{one under review}.
+    \item Selected among the \textbf{top~100 nationally} for the KAUST AI Summer Training Program.
+    \item Co-winner of \textbf{SDAIA's Enjaz Hackathon} (150K~SAR prize).
+    \item Awarded \textbf{2nd Best Graduation Project} in AI university-wide.
+    \item Additional coursework from Harvard (CS50), KAUST Academy, the University of Michigan, KFUPM, and DeepLearning.AI.
+\end{itemize}
+
+%====================
+% EDUCATION
+%====================
+\section{Education}
+
+\textbf{Bachelor of Science (B.S.) in Electrical Engineering} \hfill August 2020 -- June 2025 \\
+\textit{Islamic University of Madinah, Madinah, Saudi Arabia}
+\begin{itemize}
+    \item GPA 4.95/5, ranked first in the engineering graduating class; First Class Honors (\href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Transcript.pdf}{Academic Record})
+    \item Accredited Engineer, Saudi Council of Engineers (SCE) -- Membership No.\ 1213941
+\end{itemize}
+
+%====================
+% LANGUAGE PROFICIENCY
+%====================
+\section{Language Proficiency}
+
+\textbf{Arabic:} Native \\
+\textbf{IELTS Academic:} Overall Band \textbf{8.0} (L: 8.5, R: 8.5, W: 7.0, S: 7.0) (\href{https://drive.google.com/file/d/1XNIae4_Nk_kf3iOh6QK0ZJT7tzAMEPo4}{Certificate}) \\
+\textbf{Duolingo (DET):} Score \textbf{150}/160 (\href{https://certs.duolingo.com/hiwpvm048gwsijqu}{Certificate})
+
+%====================
+% RESEARCH EXPERIENCE
+%====================
+\section{Research Experience}
+
+\needspace{6\baselineskip}
+\textbf{AI Researcher} \hfill March 2026 -- Present \\
+\textit{Independent}
+\begin{itemize}
+    \item Published \textbf{three papers} in 2026: the HSI Control Suite in \textit{SoftwareX} (first author), real-time fall detection via pose estimation in \textit{IEEE Access}, and ED patient-arrival forecasting in \textit{MDPI Healthcare}.
+    \item First author on \textbf{PEFT (LoRA)} of \textbf{SAM 2} for schematic-capture segmentation; manuscript in revision for \textit{IEEE TCAD}.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{AI Co-Innovation Program} \hfill September 2025 \\
+\textit{Aramco \& RDIA}
+\begin{itemize}
+    \item Participated in a month-long applied AI program focused on \textbf{methane and gas detection} from remote sensors.
+    \item Investigated the use of \textbf{hyperspectral imaging} and deep learning for spectral-signature identification of fugitive emissions, building on prior HSI hardware/software experience at KFUPM.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{Research Intern (Full-time Internship)} \hfill June 2025 -- August 2025 \\
+\textit{King Fahd University of Petroleum and Minerals}
+\begin{itemize}
+    \item Designed a complete experimental protocol for a novel hyperspectral imaging dataset of date fruits, covering sample scanning, oven-drying ground truth, and data management.
+    \item Built the full open-source software stack for the lab's push-broom HSI hardware (camera control, stepper-motor synchronization, data acquisition, calibration), published in \href{https://doi.org/10.1016/j.softx.2026.102680}{\textit{SoftwareX}}.
+\end{itemize}
+
+%====================
+% WORK EXPERIENCE
+%====================
+\needspace{10\baselineskip}
+\section{Work Experience}
+
+\needspace{6\baselineskip}
+\textbf{Founding Engineer} \hfill June 2026 -- Present \\
+\textit{Simak Labs, Madinah, Saudi Arabia}
+\begin{itemize}
+    \item Built \href{https://simak.ai}{simak.ai}, an Arabic-first document extraction platform: an LLM agent interviews the user, proposes a JSON schema, and deploys a structured-output extractor with two-pass verification and human-in-the-loop grounding.
+    \item Built \href{https://delvia.health}{delvia.health}, an AI health app on Android, iOS, and web that reads lab reports and answers from a person's full health history.
+    \item Built \href{https://fastlatex.com}{fastlatex.com}, a browser \LaTeX{} editor for researchers that compiles PDFs locally with full TeX Live via WebAssembly, with no server or uploads.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{AI Engineer (Full-time Internship)} \hfill October 2025 -- February 2026 \\
+\textit{Aajil Fintech}
+\begin{itemize}
+    \item Built AI infrastructure to automate credit risk assessment, reducing manual review overhead.
+    \item Developed a neuro-fuzzy credit risk model that combines credit analysts' expert rules with learning from a small labeled sample, keeping its risk scores interpretable.
+    \item Developed a feature-engineering pipeline that generates financial analyses from raw data.
+    \item Trained and deployed classification/extraction models with end-to-end MLOps.
+    \item Bridged SMEs and the AI team, translating domain feedback into actionable model improvements.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\textbf{Engineering College Student Contributor (Part-time)} \hfill April 2023 -- June 2025 \\
+\textit{Islamic University of Madinah}
+\begin{itemize}
+    \item Managed the Engineering College's social media, producing content that increased engagement.
+    \item Led student teams on college-level technical projects, offering mentorship and coordination.
+    \item Provided student-representative feedback to faculty on program initiatives and curriculum.
+\end{itemize}
+
+%====================
+% PUBLICATIONS
+%====================
+\section{Publications}
+
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt, parsep=0pt, topsep=2pt, label={[\arabic*]}]
+
+    \item A.\ M.\ Alenezi, \underline{\textbf{M.\ Sameh}}, M.\ Aljohani, and H.\ S.\ Alharbi, ``Predicting emergency department patient arrivals at hospitals using machine learning techniques,'' \textit{MDPI Healthcare}, 2026, doi: \href{https://doi.org/10.3390/healthcare14091191}{10.3390/healthcare14091191}.
+
+    \item A.\ BenAbdennour, \underline{\textbf{M.\ Sameh}}, B.\ A.\ Khawaja, A.\ K.\ Vallappil, A.\ M.\ Alenezi, Q.\ H.\ Abbasi, and S.\ Qazi, ``Real-time human fall detection from video using YOLOv11 with pose estimation: A paradigm shift toward efficient transformer-based architectures,'' \textit{IEEE Access}, 2026, doi: \href{https://doi.org/10.1109/ACCESS.2026.3674843}{10.1109/ACCESS.2026.3674843}.
+
+    \item \underline{\textbf{M.\ Sameh}}, A.\ BenAbdennour, and J.\ K.\ Ali, ``Efficiently adapting SAM 2 for automated schematic capture from hand-drawn circuit diagrams,'' \textit{IEEE Trans.\ on CAD of Integrated Circuits and Systems}, no.\ TCAD-2025-0847, revision under preparation. [\href{https://docs.google.com/document/d/1F6Xp7tv1xqBt4ojfr0OUyZ-czaBAweY8-Oc1IMQmPW4/edit?usp=sharing}{Abstract}]
+
+    \item \underline{\textbf{M.\ Sameh}}, A.\ Hussein, and A.\ AlBeladi, ``HSI Control Suite: An integrated GUI for operating and acquiring data from DIY push-broom hyperspectral imaging systems,'' \textit{SoftwareX}, 2026, doi: \href{https://doi.org/10.1016/j.softx.2026.102680}{10.1016/j.softx.2026.102680}.
+
+\end{enumerate}
+
+%====================
+% SKILLS
+%====================
+\section{Skills}
+
+\textbf{AI/ML:} Deep Learning, Foundation Models \& VLMs, Computer Vision (Detection, Segmentation, Classification), Parameter-Efficient Fine-Tuning (LoRA), Transfer Learning, NLP/LLM Integration, Hyperparameter Optimization (HPO) \\
+\textbf{Languages \& Libraries:} Python (PyTorch, TensorFlow, Keras, scikit-learn, NumPy, Pandas, OpenCV), C, SQL, JavaScript \\
+\textbf{Engineering:} Control Theory, Digital Signal Processing, Image Processing, Embedded Systems \\
+\textbf{Tools:} MATLAB/Simulink/Simscape, Multisim, Git, Linux, \LaTeX{}, Django, HTML/CSS \\
+\textbf{Project Portfolio:} \href{https://mahmoud-sameh.me/projects}{Selected Projects}
+
+%====================
+% COURSES
+%====================
+\section{Courses}
+
+\begin{itemize}
+    \item \href{https://drive.google.com/file/d/1ac0k426s2n_2xGi4S_94i1GXu-SInNdP}{KFUPM: Research Skills} (10-Hour Course, June 2025)
+    \item KAUST Academy: \href{https://drive.google.com/file/d/1PmtHOIsClAmkJRSYVuh4JTqRT2wR0jRy}{Intro to AI} \& \href{https://drive.google.com/file/d/1rHS5PM1B7ybo28bhWVvomUxvcA3THdSQ}{Advanced AI} (Passed All 3 Stages, January -- June 2024)
+    \item \href{https://drive.google.com/file/d/1G_3iRQgpgv_3s9dKEcYYTLn4n6ER897o}{Essentials of Survey Methodology in Scientific Research} (April 2024)
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/ZNPZ3QTJP4DR}{Mathematics for ML \& Data Science Specialization} (2 Courses, October 2023)
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/AR59PT86Z8KV}{Python 3 Programming Specialization} (4 Courses, University of Michigan, October 2023)
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/XBWLJMSRCNCS}{Deep Learning Specialization} (5 Courses, deeplearning.ai, August 2022 -- August 2023)
+    \item \href{https://cs50.harvard.edu/certificates/34fb726e-df28-4e23-b51a-567465d2ba36}{Harvard CS50: AI with Python}, \href{https://cs50.harvard.edu/certificates/a7046c46-5173-4d85-9b46-4e80d49e9e5f}{Intro to CS}, \href{https://cs50.harvard.edu/certificates/a5b061d3-6096-4f6f-95f2-5abaf5068b45}{Understanding Technology} (July 2021 -- August 2022)
+    \item \href{https://www.coursera.org/account/accomplishments/certificate/K9KVLDVQXKPH}{Michigan Python Specialization} (5 Courses, December 2020 -- May 2021)
+    \item \href{https://drive.google.com/file/d/1Qld1C9ls_WXaPRMBtj52VcwJe99sWPue}{Entrepreneurship Program} (36-Hour Intensive, April 2021)
+\end{itemize}
+\noindent Full list with certificates: \href{https://mahmoud-sameh.me/cv/Mahmoud_Sameh_Certificates.pdf}{Direct Link}
+
+%====================
+% PARTICIPATION & ACKNOWLEDGMENT
+%====================
+\section{Participation \& Acknowledgment}
+
+\begin{itemize}
+    \item Aramco \& RDIA: AI Co-Innovation (\href{https://drive.google.com/file/d/1nK80cLlYmrL7zdheAk0iBbEg5E7hZLQ1}{Certificate}, September 2025)
+    \item 2nd Best Graduation Project in AI, university-wide (June 2025)
+    \item Acknowledgment of Academic Excellence (\href{https://drive.google.com/file/d/1uWwoPLUG6_SnSjrmVi59E9qlraesoGZN}{Certificate}, May 2025)
+    \item Letter of Appreciation, Control Lab Redesign (\href{https://drive.google.com/file/d/1U9wT50v8ILNLe8uOIA3PEqst3398xWAI}{Letter}, April 2025)
+    \item 13th International Cultural Festival (\href{https://drive.google.com/file/d/11go0R0-DrOSXo_JHKjosuXk-_3gTVG38}{Certificate}, April 2025)
+    \item KSU Engineering Day Competitions (\href{https://drive.google.com/file/d/1yqjpORplfalYprRufce9tcu6ARD4IiX7}{Certificate}, February 2025)
+    \item Enjaz Hackathon (\href{https://drive.google.com/file/d/1Sf54DT8y95k4F92S2wiBXaH75mxIL_mk}{Certificate 1}, \href{https://drive.google.com/file/d/1aL0fQ2zMIULmd_scjSJOl4Cgo_PJy3ho}{Certificate 2}, January 2025)
+    \item WRO Saudi 2023 RoboSport (\href{https://drive.google.com/file/d/1zBxdX8rtewzGz0tqwLYWdWaltRhbXjqd}{Certificate}, October 2023)
+    \item International Conference on Cyber Terrorism (\href{https://drive.google.com/file/d/1DEWFjuyaYwk1IP00cqpmQC7vgaG10q9M}{Certificate}, December 2022)
+\end{itemize}
+
+\end{document}

@@ -21,8 +21,12 @@ Thumbs.db
 *.swp
 *.swo
 
-# Ignore everything in CV/ except the published PDFs (listed in src/cv-links.mjs)
+# Ignore everything in CV/ except the LaTeX sources and the published PDFs
+# (listed in src/cv-links.mjs). LaTeX build files (.aux, .log, ...) stay ignored.
 CV/*
+!CV/*.tex
+# Cover letter: holds the personal email, kept local until decided
+CV/Mahmoud_Sameh_CL_IsDB.tex
 !CV/Mahmoud_Sameh_CV.pdf
 !CV/Mahmoud_Sameh_CV_AI.pdf
 !CV/Mahmoud_Sameh_CV_AIS.pdf
